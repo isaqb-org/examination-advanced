@@ -8,10 +8,10 @@ This repository is public. Never add real examination tasks, reports or guidance
 
 | Document | Source | Published so far |
 |---|---|---|
-| Examination rules, 2 September 2026 | [docs/examination-rules.adoc](docs/examination-rules.adoc) | PDF: [English](existing-docs/examination-rules-en.pdf), [German](existing-docs/examination-rules-de.pdf) |
+| Examination rules, version 1.1, 28 December 2026 | [docs/examination-rules.adoc](docs/examination-rules.adoc) | PDF: [English](existing-docs/examination-rules-en.pdf), [German](existing-docs/examination-rules-de.pdf) |
 | Sample task "BigSpender" (information system), version 1.5, 20 May 2017 | [docs/sample-task-bigspender.adoc](docs/sample-task-bigspender.adoc) | PDF: [English](existing-docs/sample-task-bigspender-en.pdf), [German](existing-docs/sample-task-bigspender-de.pdf) |
 
-The AsciiDoc files were made from the PDF files. The [release notes](CHANGELOG.md) list the few corrections.
+The AsciiDoc files were made from the PDF files. The [changelog](CHANGELOG.md) lists all changes since then.
 
 ## Folders
 
@@ -27,7 +27,11 @@ The AsciiDoc files were made from the PDF files. The [release notes](CHANGELOG.m
 
 Each chapter file holds both languages: German between `tag::DE[]` and `end::DE[]`, English between `tag::EN[]` and `end::EN[]`. Always change both. Write one sentence per line, then a change is easy to review.
 
-When the content changes, also update the date or version at the top of the document's main file.
+When the content of a document changes:
+
+1. Give it a new version number and date, in both languages, at the top of its main file and in the table above.
+2. Describe the change in [CHANGELOG.md](CHANGELOG.md).
+3. Name the document, its new version and the change in the commit message. Use one commit per document.
 
 ## Build
 

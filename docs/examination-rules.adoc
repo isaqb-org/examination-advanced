@@ -12,12 +12,14 @@ include::config/i18n-definitions.adoc[tags={language}]
 
 <<<
 ifeval::["{language}" == "DE"]
-*Datum:* 2026-09-02 +
+*Version:* 1.1 +
+*Datum:* 2026-12-28 +
 *Verteilung:* öffentlich +
 *Status:* freigegeben
 endif::[]
 ifeval::["{language}" == "EN"]
-*Date:* 2026-09-02 +
+*Version:* 1.1 +
+*Date:* 2026-12-28 +
 *Distribution:* public +
 *Status:* released
 endif::[]

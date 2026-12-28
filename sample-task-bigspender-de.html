@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.26">
+<link rel="icon" type="image/png" href="html-theme/favicon.png">
+<title>BigSpenderAufgabe für die CPSA-Advanced Abschlussaufgabe (Informationssystem)</title>
+<link rel="stylesheet" href="html-theme/isaqb-theme.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="book toc2 toc-left">
+<div id="header">
+<h1>BigSpender<br><strong>Aufgabe für die CPSA-Advanced Abschlussaufgabe (Informationssystem)</strong></h1>
+<div class="details">
+<span id="revnumber"> 2026.1-rev1-DE,</span>
+<span id="revdate">20261228</span>
+</div>
+<div id="toc" class="toc2">
+<div id="toctitle">Inhaltsverzeichnis</div>
+<ul class="sectlevel1">
+<li><a href="#_abstract_für_die_aufgabe">Abstract für die Aufgabe</a></li>
+<li><a href="#_fallbeispiel_bigspender">Fallbeispiel BigSpender</a>
+<ul class="sectlevel2">
+<li><a href="#_überblick">Überblick</a></li>
+<li><a href="#_fachlicher_kontext">Fachlicher Kontext</a></li>
+<li><a href="#_fachklassenmodell_und_glossar">Fachklassenmodell und Glossar</a></li>
+<li><a href="#_stakeholder">Stakeholder</a></li>
+<li><a href="#_interview_mit_dem_auftraggeber_cfo_manfred_schneider">Interview mit dem Auftraggeber – CFO Manfred Schneider</a></li>
+<li><a href="#_exemplarische_user_stories">Exemplarische User Stories</a></li>
+<li><a href="#_verfügbarkeit_des_systems">Verfügbarkeit des Systems</a></li>
+<li><a href="#_technische_randbedingungen">Technische Randbedingungen</a></li>
+<li><a href="#_mengengerüst">Mengengerüst</a></li>
+</ul>
+</li>
+<li><a href="#_ihre_aufgabe">Ihre Aufgabe</a>
+<ul class="sectlevel2">
+<li><a href="#_teilaufgabe_1_qualitätsanforderungen">Teilaufgabe 1 – Qualitätsanforderungen</a></li>
+<li><a href="#_teilaufgabe_2_lösungsstrategie">Teilaufgabe 2 – Lösungsstrategie</a></li>
+<li><a href="#_teilaufgabe_3_technischer_kontext">Teilaufgabe 3 – Technischer Kontext</a></li>
+<li><a href="#_teilaufgabe_4_fachliche_strukturierung">Teilaufgabe 4 – Fachliche Strukturierung</a></li>
+<li><a href="#_teilaufgabe_5_technologie_entscheidungen">Teilaufgabe 5 – Technologie-Entscheidungen</a></li>
+<li><a href="#_teilaufgabe_6_bewertung">Teilaufgabe 6 – Bewertung</a></li>
+<li><a href="#_beachten_sie_für_ihre_lösung">Beachten Sie für Ihre Lösung</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div style="page-break-after: always;"></div>
+<div class="paragraph">
+<p>28.12.2026</p>
+</div>
+<!-- toc disabled -->
+<div style="page-break-after: always;"></div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_abstract_für_die_aufgabe">Abstract für die Aufgabe</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Entwerfen Sie ein System für den kompletten Prozess der elektronischen Spesenabrechnung – vom Einscannen und Archivieren der Belege, über die Genehmigung der Spesen inklusive Rückfragen bis zur Auszahlung der Spesen mit dem nächsten Gehalt, das auch Revisionsanforderungen erfüllt.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_fallbeispiel_bigspender">Fallbeispiel BigSpender</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_überblick">Überblick</h3>
+<div class="sect3">
+<h4 id="_die_rückkehr_des_spesenritters">Die Rückkehr des Spesenritters</h4>
+<div class="paragraph">
+<p>Stefan R. (Vertriebsmitarbeiter bei der Big AG) kehrt freitags an den Arbeitsplatz zurück, nachdem er eine anstrengende Woche auf Reisen verbracht hat.
+Er hat Kunden besucht, denen er die neuen Produkte seiner Firma vorgestellt hat.
+Natürlich ist er auch wieder mit ihnen essen gegangen (inzwischen macht Stefan sich Sorgen um seine Figur, doch das gehört nicht hierher).</p>
+</div>
+<div class="paragraph">
+<p>Stefans Kollegen nennen ihn den „Spesenritter“, denn er gibt auf Reisen viel aus.
+Sein Chef sagt nichts dazu, denn Stefan ist als Vertriebler einfach unschlagbar.
+Manchmal fragt sich Stefans Chef jedoch schon, ob man unterwegs wirklich so viel Geld ausgeben muss.</p>
+</div>
+<div class="paragraph">
+<p>Die Belege für Flugtickets, Hotelübernachtungen, Taxifahrten und die Spesen für das Essen mit seinen Kunden tütet Stefan in einen Umschlag ein, beschriftet ihn groß mit dem Wort „Spesen“ und wirft ihn in den Postkorb.
+Er möchte sich nicht weiter darum kümmern.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_die_beraterin">Die Beraterin</h4>
+<div class="paragraph">
+<p>Daniela S. und ihre Kollegen sind als Consultants in Projekten unterwegs, in denen sie die Systeme der Big AG beim Kunden einführen.
+Der Kunde zahlt für Danielas Einsätze.
+Die Spesen, die Daniela unterwegs macht, werden dem Kunden 1:1 weiterberechnet.
+Es ist wichtig, dass die Rechnung stimmt, denn Danielas Kunden sind kritisch.</p>
+</div>
+<div class="paragraph">
+<p>Auch Daniela hält sich an das Freitags-Ritual: Belege sammeln, eintüten, Projektname draufschreiben, in den Postkorb werfen.
+Sie ist im Sinne dieser Aufgabe auch eine „Spesenritterin“, auch wenn ihre Kollegen sie nicht so nennen.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_was_ist_bigspender">Was ist BigSpender?</h4>
+<div class="paragraph">
+<p>BigSpender ist ein Abrechnungssystem für Spesen.
+Für die Big AG ist der Aufwand für die Bearbeitung der Spesenbelege einfach zu groß geworden, und so beauftragt Big ihre IT-Abteilung damit, ein neues System für die elektronische Spesenabrechnung zu erstellen.
+Es soll den kompletten Prozess vom Einscannen und Archivieren der Belege, über die Genehmigung der Spesen inklusive Rückfragen bis zur Auszahlung der Spesen mit dem nächsten Gehalt abdecken.
+Die Kunden der Big AG sollen korrekte Rechnungen inkl. Spesen bekommen.
+Revisoren müssen bei einer Betriebsprüfung der Big AG durch das Finanzamt für jeden Einzelfall nachweisen können, was mit den Spesen passiert ist.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_die_aufgabe">Die Aufgabe</h4>
+<div class="paragraph">
+<p>BigSpender ist eine Idee, sie existiert im Moment nur in den Köpfen.
+CFO Manfred Schneider plant, das System nächstes Jahr in Betrieb zu nehmen.
+Auf den folgenden Seiten finden Sie einige Informationen zum Umfeld und zu den Anforderungen.
+Ihre eigentliche Aufgabe – einen Lösungsentwurf für BigSpender – finden Sie im Anschluss.</p>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_fachlicher_kontext">Fachlicher Kontext</h3>
+<div class="paragraph">
+<p>Das folgende Diagramm zeigt aus fachlicher Sicht, mit wem das zukünftige BigSpender-System (dargestellt in der Mitte) interagieren soll:</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/bigspender-context-de.png" alt="Kontextdiagramm von BigSpender">
+</div>
+</div>
+<div class="paragraph">
+<p>Kurze Beschreibungen zu den Akteuren (Benutzern, Fremdsystemen):</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Spesenritter: hat Belege für die gemachten Spesen.
+Er möchte sie erstattet bekommen und ab und zu Einblick in sein Spesenkonto haben</p>
+</li>
+<li>
+<p>Beleg-Scanner: Benutzer, der die Belege einscannt, ablegt und den Kunden oder Projekten im System zuordnet</p>
+</li>
+<li>
+<p>Genehmiger: in der Regel ein Vorgesetzter.
+Er schaut sich die Spesen an, genehmigt sie oder stellt Rückfragen an die Spesenritter.</p>
+</li>
+<li>
+<p>Fachlicher Admin: Mitarbeiter, der dafür verantwortlich ist, dass das System die meisten Spesen-Entscheidungen autonom und richtig treffen kann.
+Er hinterlegt dafür Regeln im System.</p>
+</li>
+<li>
+<p>Revisor: Mitarbeiter, der einzelne Spesenabrechnungen nachvollzieht, zum Beispiel für eine Betriebsprüfung durch das Finanzamt, aber auch aus internem Anlass.</p>
+</li>
+<li>
+<p>Postkorb: ein physischer Container für die Tüten mit den Spesen-Belegen</p>
+</li>
+<li>
+<p>Gehaltsabrechnung: Fremdsystem, SAP-basiert, rechnet die Gehälter der Mitarbeiter ab und zahlt auch die Spesen mit aus</p>
+</li>
+<li>
+<p>User Directory: Fremdsystem, hält die Benutzerdaten (Name, Abteilungszugehörigkeit, Rolle in der Abteilung, usw.)</p>
+</li>
+<li>
+<p>Dokumentenarchiv: Fremdsystem, das Dokumente (also auch Spesenbelege) elektronisch ablegt und wiederfindet</p>
+</li>
+<li>
+<p>Rechnungen: Fremdsystem, SAP-basiert, das Rechnungen für die Kunden der Big AG erstellt</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_fachklassenmodell_und_glossar">Fachklassenmodell und Glossar</h3>
+<div class="paragraph">
+<p>Das folgende Diagramm stammt aus einer ersten Analysesitzung mit dem Kunden und gibt einen (noch sehr einfachen und unvollständigen) Überblick über die Fachlichkeit.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/bigspender-classes-de.png" alt="Fachklassenmodell von BigSpender">
+</div>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Begriff</th>
+<th class="tableblock halign-left valign-top">Erläuterung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Spesenritter</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mitarbeiter, der Spesen verursacht hat</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vorgang</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Anlass, dem mehrere Spesenbelege zuzuordnen sind, z.B. eine Reise zum Projekteinsatz, ein Messebesuch oder eine Vertriebsaktion</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Beleg</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Eine Quittung über ausgegebenes Geld, z.B. ein Flugticket, ein Bahnticket, eine Taxiquittung, eine Hotelrechnung, ein Restaurantbeleg</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kostenstelle</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Buchhaltungsobjekt mit der Aufgabe, Kosten zu sammeln, die einem bestimmten Thema, einer Kostenart, einem Zeitraum oder einer Abteilung zuzuordnen sind</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kunde</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Person, die für die Leistungen der Big AG bezahlen muss</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Beratungsprojekt</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Ein Projekt, in dem Consultants der Big AG tätig sind</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rechnung</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Eine Zusammenstellung der Leistungen, die im Rahmen eines Beratungsprojektes erbracht wurden, zusammen mit Angaben über das Honorar und die Spesen</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="_stakeholder">Stakeholder</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Benutzer des Systems</p>
+</li>
+<li>
+<p>Rechenzentrum, das die Lösung betreibt</p>
+</li>
+<li>
+<p>Chef der Finanzen (CFO)</p>
+</li>
+<li>
+<p>Kunden</p>
+</li>
+<li>
+<p>Entwicklungsteam</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_interview_mit_dem_auftraggeber_cfo_manfred_schneider">Interview mit dem Auftraggeber – CFO Manfred Schneider</h3>
+<div class="paragraph">
+<p>Da Manfred Schneider als Auftraggeber fungiert, werden im folgenden Interview verbindliche Anforderungen an das System herausgestellt.</p>
+</div>
+<div class="paragraph">
+<p><strong>Frage:</strong> Herr Schneider, was genau ist eigentlich BigSpender?</p>
+</div>
+<div class="paragraph">
+<p><strong>Antwort:</strong> Durch BigSpender wollen wir endlich mit dem großen Aufwand für die Spesenabrechnung Schluss machen.
+Die Mitarbeiter sollen ihre Belege nach wie vor einfach abgeben können.
+Doch unsere Buchhaltungsabteilungen, die dadurch bisher völlig überlastet sind, sollen die Belege nur noch einscannen – alles Weitere soll das System für sie machen.</p>
+</div>
+<div class="paragraph">
+<p>Bisher müssen meine Leute in der Buchhaltung die Spesen genau untersuchen, den Steueranteil und den geldwerten Vorteil betrachten, nicht erstattbare Anteile bei den Verpflegungskosten berücksichtigen und dann den richtigen Betrag erstatten.
+Und das bei Steuervorschriften, die sich ständig verändern, einfach ein Alptraum! (macht ein schmerzvolles Gesicht)</p>
+</div>
+<div class="paragraph">
+<p>In Zukunft soll das Meiste davon das System machen.
+Die Mitarbeiter bekommen ihre Spesen erstattet oder bekommen eine Rückfrage, wenn noch etwas fehlt oder unklar ist.
+Die Kunden bekommen die Spesen für Consultants mit auf ihre Rechnung.
+Da ging bisher so manches schief, was wieder Aufwand für Rückfragen in der Buchhaltung machte.
+Das wollen wir jetzt abstellen.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Was ist mit Daten, die nicht auf den eingescannten Belegen stehen und dennoch für das Finanzamt benötigt werden?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Sie meinen Reisedauer, –ziel und dergleichen.
+Diese sollen beim Scannen des Beleges mit angegeben werden, bevor die Reise einer Kostenstelle zugeordnet wird.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Fokussieren Sie sich mit BigSpender auf den deutschsprachigen Raum?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Nein, das muss weltweit funktionieren!
+Sie wissen ja, wir haben an einem Standort bis zu 1000 Mitarbeiter und wir sind in 13 Ländern der Erde präsent, darunter die Amerikas, Europa, der Mittlere Osten und Asien.
+Unsere Consultants, die von Projekten in London, New York und Singapur zurückkehren, haben Spesen in verschiedenen Währungen gemacht.
+Das muss korrekt gebucht und umgerechnet werden.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Was will ein typischer Benutzer?
+Was ist ihm wichtig?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Die <strong>Spesenritter</strong> wollen ihre Belege „nur schnell eben“ loswerden und sich nicht weiter darum kümmern.
+Das sollen sie auch nicht, denn ihre Arbeitszeit bringt uns direkten Umsatz.
+Bis zu einem bestimmten Betrag, der pro Spesenritter oder pro Abteilung festgelegt wird, kann automatisch entschieden werden.</p>
+</div>
+<div class="paragraph">
+<p>Die Vorgesetzten wollen auf keinen Fall mit jedem einzelnen Vorgang belästigt werden, sondern nur oberhalb einer gewissen Größenordnung über die Genehmigung entscheiden.
+Die Grenze dafür ist natürlich von Abteilung zu Abteilung verschieden.
+Wenn ein <strong>Genehmiger</strong> nun eine Rückfrage an einen Spesenritter hat und die Antwort erst nach ein paar Tagen zurückkommt, möchte er sich natürlich nicht mehr durch die ganze Historie des Falles kämpfen müssen, sondern will vom System gleich gezeigt bekommen, worum es ging.
+Führungskräfte reservieren dafür nur sehr wenig Zeit und Platz im Kopf, das ist wichtig!</p>
+</div>
+<div class="paragraph">
+<p>Die <strong>Revisoren</strong> sind da anders.
+Sie sind „Erbsenzähler“ und wollen wirklich jedes Detail eines Vorgangs nachvollziehen können.
+Das müssen sie auch.
+Wenn das Finanzamt eine Betriebsprüfung bei einem unserer Kunden hatte und danach bei uns einen Vergleich der Spesen machen möchte, dann muss das schnell und trotzdem ganz genau und transparent erfolgen.
+Zumindest bei uns in Deutschland.
+In anderen Ländern herrschen mitunter andere Sitten – Sie verstehen doch, was ich meine?</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Ich denke schon, aber: Compliance ist doch auch dort ein Thema, oder nicht?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Ganz richtig.
+Doch: Es reicht, wenn das System BigSpender die bzgl. der Spesenabrechnung relevanten Regeln beherrscht und wenn man sie bei Bedarf landesspezifisch anpassen kann.
+Man muss Compliance ja nicht an die große Glocke hängen, darf aber die <strong>Revisoren</strong> nicht aus den Augen verlieren.
+Unsere Hauptadressaten sind dennoch die <strong>Spesenritter</strong> und <strong>Genehmiger</strong>!</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Gibt es Fremdsysteme, die integriert werden müssen?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Wir hatten da ja zusammen diesen Systemkontext gemalt.
+Unser <strong>Gehaltssystem</strong> muss integriert werden, damit die Mitarbeiter ihre Spesen zurückbekommen.
+Das <strong>Rechnungssystem</strong> muss ebenfalls angeschlossen sein, damit unsere Kunden die Spesen auf die Rechnung gesetzt bekommen.
+In unserem zentralen <strong>User Directory</strong> sind alle Mitarbeiter eingetragen.
+Da pro Person nur ein Passwort erforderlich sein darf, ist es wichtig, dass BigSpender das User Directory kontaktiert, sobald es um die Anmeldung eines Benutzers geht.
+Und last not least, unser <strong>Dokumentenarchivsystem</strong>.
+Das nutzen wir für alle Dokumente, die wir elektronisch aufheben wollen, also auch für die Spesenbelege.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Wie sieht es mit den Benutzungsoberflächen aus?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> An sich interagieren die Benutzer an drei Stellen mit dem System: Der Beleg-Scanner schiebt die Belege in ein Lesegerät.
+Er braucht nur eine ganz einfache Oberfläche, mit der er zuordnen kann, von wem die Belege kommen und für welche Kostenstelle sie gedacht sind.
+Die zweite Oberfläche soll als Webseiten im Intranet liegen.
+Die Spesenritter informieren sich im Intranet, wie es in ihrem Spesenkonto aussieht und beantworten dort auch die Rückfragen der Genehmiger, die sie per E-Mail erhalten haben.
+Die Genehmiger arbeiten ebenfalls mit dieser Intranet-Web-Anwendung.
+Die dritte Stelle sind die E-Mails selbst: Für deren Inhalt müssen im System Vorlagen hinterlegt werden können, deren Platzhalter dann von BigSpender mit den echten Daten der Spesenvorgänge gefüllt werden.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Das mit den E-Mails ist mir nicht ganz klar.
+Wie geht das denn genau?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> BigSpender verschickt E-Mails an die Beteiligten im Workflow.
+Wenn z.B. ein Genehmiger feststellt, dass in den eingereichten Spesenbelegen etwas nicht stimmt oder unvollständig ist, schreibt er ein paar Fragen dazu.
+BigSpender speichert die Fragen und benachrichtigt den Spesenritter per E-Mail, dass zu seinen Spesen eine Rückfrage vorliegt.
+In der E-Mail ist ein Link, der dem Spesenritter erlaubt, mit einem Klick zu dem betroffenen Vorgang im System zu gelangen.
+Der Spesenritter beantwortet die Fragen direkt in BigSpender und schließt die Antwort ab.
+In dem Moment schickt BigSpender wieder eine E-Mail an den, der die Frage gestellt hat, also den Genehmiger.
+So geht das hin und her, bis alles klar ist und der Genehmiger den Vorgang freigibt.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Woran erkennt BigSpender, dass es über bestimmte Spesen selbst entscheiden kann und der Genehmiger gar nicht involviert werden muss?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Dafür hinterlegt unser Fachlicher Administrator entsprechende Regeln.
+Er kann z.B. hinterlegen: „Wenn Spesen für Projekt X anfallen, die am Ende der Woche insgesamt kleiner als Y Euro sind, dann genehmige sofort und frage nicht nach.“ Oder umgekehrt: „Wenn Spesen entstehen, die mehr als 20% vom Wochendurchschnitt des Projektes Z abweichen, dann löse eine Frage an den Genehmiger aus.“ Dadurch werden unsere Genehmiger nicht mit jeder Kleinigkeit belästigt und sind trotzdem rechtzeitig eingebunden.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Ist die Gestaltung der Intranet-Webseite auch Teil unserer Aufgabe?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Nein, wir arbeiten da mit einer Agentur zusammen.
+Die liefern Ihnen dann HTML-Seiten, das Bildmaterial, … Erste vorzeigbare Fassungen gibt es schon.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Muss die Site hochverfügbar sein?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Ich weiß nicht genau, was das heißt.
+Klar ist es unangenehm, wenn die Intranet-Site einmal nicht verfügbar ist.
+Doch Spesen sind nicht unbedingt zeitkritisch: Die Bearbeitung lässt sich verschieben bis die Site wieder online ist.
+Was jedoch absolut inakzeptabel wäre: Wenn ein Genehmiger einen Vorgang durchsieht und kommentiert, die Site plötzlich weg ist und er anschließend im Workflow wieder bei Schritt 1 anfangen müsste.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Was darf mit den Daten passieren, wenn BigSpender katastrophal ausfällt?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Bei einem Ausfall kann das System – wie bereits erwähnt – für eine gewisse Zeit nicht verfügbar sein.
+Allerdings sollten wir die Daten angemessen sichern und wiederherstellen können.
+Ein Datenverlust der letzten 24h ist vermutlich zu verkraften.
+Allerdings müssen wir in der Lage sein, einmal eingegebene und bestätigte Daten wieder einem Vorgang zuordnen zu können.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Wie funktioniert der Start und was erwarten Sie für die Zukunft von BigSpender?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> Wir wollen zunächst in drei sehr verschiedenen Ländern klein starten, um sicherzugehen, nicht mit einem „zu deutschen“ Blickwinkel zu starten.
+Dann nehmen wir weltweit nach und nach die anderen Länder hinzu.</p>
+</div>
+<div class="paragraph">
+<p>Sobald alles einmal läuft, sind wir aber nicht fertig!
+Gesetzliche Vorgaben ändern sich häufig, und wir müssen die Regeln im System ständig anpassen können.
+Auch kommt es vor, dass sich die Struktur unserer Organisation ändert.
+Oder wir kaufen andere Unternehmen hinzu, die wir dann ebenfalls integrieren müssen.
+BigSpender muss also flexibel sein und das alles mitmachen.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Wann haben Sie vor, live zu gehen?</p>
+</div>
+<div class="paragraph">
+<p><strong>A:</strong> In 6 Monaten.
+Ich hoffe, das ist nicht zu sportlich.
+Doch wie gesagt, erst mal nur in drei Ländern.
+An Aufwand stehen uns bis dahin 950 Personentage vom Entwicklungsteam zur Verfügung.</p>
+</div>
+<div class="paragraph">
+<p><strong>F:</strong> Vielen Dank für das Gespräch!</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_exemplarische_user_stories">Exemplarische User Stories</h3>
+<div class="paragraph">
+<p>Die folgenden User Stories vermitteln einen Eindruck über die geforderte Funktionalität.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Als Beleg-Scanner möchte ich Spesenbelege einscannen, im System ablegen und einer Kostenstelle zuordnen.</p>
+</li>
+<li>
+<p>Als Beleg-Scanner möchte ich zusätzliche Reisedaten im System ablegen und zum eingescannten Beleg zuordnen.</p>
+</li>
+<li>
+<p>Als Spesenritter möchte ich in meinem Spesenkonto erkennen können, welche meiner Belege schon erfasst wurden, welche genehmigt wurden und welche schon ausgezahlt sind.</p>
+</li>
+<li>
+<p>Als Genehmiger möchte ich per E-Mail über einen zu genehmigenden Vorgang informiert werden, aber nur wenn dessen Spesenbetrag ein eingestelltes Limit überschreitet.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.</p>
+</li>
+<li>
+<p>Als Genehmiger möchte ich eine Rückfrage zu einem Vorgang an den Spesenritter stellen können.</p>
+</li>
+<li>
+<p>Als Genehmiger möchte ich per E-Mail benachrichtigt werden, sobald ein Spesenritter meine Rückfrage beantwortet hat.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.</p>
+</li>
+<li>
+<p>Als Spesenritter möchte ich per E-Mail benachrichtigt werden, wenn es im Genehmigungsprozess zu einem meiner Vorgänge Rückfragen gibt.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.</p>
+</li>
+<li>
+<p>Als Revisor möchte ich zu einer Kundenrechnung, die mir zur Prüfung vorgelegt wird, sofort die zugehörigen Spesenbelege finden und lesbar angezeigt bekommen, um sie mit der Rechnung vergleichen zu können.</p>
+</li>
+<li>
+<p>Als Revisor möchte ich eine Rückfrage zu existierenden Spesen stellen können. (Hinweis: Vom Prinzip her wie beim Genehmiger realisieren, der Umgang mit E-Mails und Vorgängen im System ist analog).</p>
+</li>
+<li>
+<p>Als Fachlicher Admin möchte ich Steuervorschriften im System hinterlegen oder ändern.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_verfügbarkeit_des_systems">Verfügbarkeit des Systems</h3>
+<div class="paragraph">
+<p>Wenn eines der externen Systeme (Gehaltsabrechnung, Dokumentenarchiv oder Rechnungen) einmal nicht verfügbar sein sollte, muss BigSpender trotzdem korrekt weiterarbeiten.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_technische_randbedingungen">Technische Randbedingungen</h3>
+<div class="paragraph">
+<p>Das Intranet basiert auf Windows-Servern, das User Directory ist dementsprechend ein Active Directory von Microsoft.
+Die Browser verwenden NTLM zur Authentisierung der Benutzer.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_mengengerüst">Mengengerüst</h3>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top"></th>
+<th class="tableblock halign-left valign-top">Erwartete Menge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Benutzer</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">100-1000 pro Standort</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Standorte</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">25</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Belege pro Vorgang</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">5</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vorgänge pro Person und Woche</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">80%: nur 1 Vorgang<br>
+20%: bis 5 Vorgänge</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Speicherbedarf pro Vorgang</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1,5 Megabyte</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_ihre_aufgabe">Ihre Aufgabe</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Im Rahmen dieser Aufgabe entwerfen Sie auf Basis der vorgelegten Informationen eine Architektur für BigSpender.
+Ihre Entscheidungen halten Sie dabei nachvollziehbar an den passenden Stellen in den Teilaufgaben fest.
+Sie haben die Freiheit, Annahmen zu treffen, die im Einklang mit der Aufgabenstellung stehen und Ihnen helfen, offene Punkte auch ohne Rückmeldung durch Stakeholder zu klären.
+Ihre Annahmen halten Sie genauso fest, wie Ihre Entscheidungen.
+Stellen Sie dabei sicher, dass diese sich nicht untereinander, und auch nicht der Aufgabenstellung widersprechen!</p>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_1_qualitätsanforderungen">Teilaufgabe 1 – Qualitätsanforderungen</h3>
+<div class="paragraph">
+<p>Leiten Sie Qualitätsszenarios aus dem Fallbeispiel ab und ordnen Sie diesen eine fachliche Wichtigkeit zu.
+Erstellen Sie einen Qualitätsbaum, der den Zusammenhang mit den relevanten Qualitätsmerkmalen zeigt.
+Filtern Sie die wichtigsten Qualitätsziele heraus und gewichten Sie diese.
+Stellen Sie bitte dar, welche Qualitätsmerkmale von welchen Qualitätsszenarien beeinflusst werden.</p>
+</div>
+<div class="paragraph">
+<p>Erwartete Ergebnisse:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>3-5 Qualitätsziele als Tabelle, pro Ziel Qualitätsmerkmal und kurze Motivation des Zieles (2-3 Sätze pro Ziel) sowie die Gewichtung des Ziels</p>
+</li>
+<li>
+<p>Ein ausformuliertes Qualitätsszenario pro Qualitätsziel, jeweils mit fachlicher Wichtigkeit</p>
+</li>
+<li>
+<p>1 Qualitätsbaum als Grafik</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_2_lösungsstrategie">Teilaufgabe 2 – Lösungsstrategie</h3>
+<div class="paragraph">
+<p>Beschreiben Sie die Lösungsstrategie, die Ihren Entwurf des Systems BigSpender leitet.
+Sie sollten damit allen Stakeholdern die wesentlichen Rahmenparameter, Annahmen und Grundprinzipien vermitteln, die den Entwurfsentscheidungen zugrunde liegen.</p>
+</div>
+<div class="paragraph">
+<p>Erwartete Ergebnisse:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Die Form kann wahlweise tabellarisch oder auch rein textuell sein.</p>
+</li>
+<li>
+<p>Wenn Sie auf Tabellen oder Skizzen verzichten, beschränken Sie die Beschreibung auf 3-4 kurze Absätze bzw. bis zu einer Din A4-Seite.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_3_technischer_kontext">Teilaufgabe 3 – Technischer Kontext</h3>
+<div class="paragraph">
+<p>Erstellen Sie einen technischen Kontext für BigSpender.
+Identifizieren Sie alle Benutzer, Geräte und Fremdsysteme, auch solche, die technisch motiviert sind und in der fachlichen Kontextsicht (oben) fehlen.
+Entscheiden Sie dabei, welche Teile Sie im Rahmen des Vorhabens selber entwickeln würden, und welche Sie zukaufen (bzw. als Open Source verwenden) und grenzen Sie dies entsprechend ab.
+Geben Sie bei jeder Verbindung zwischen technischen Knoten auch jeweils den Kommunikationsmechanismus an.</p>
+</div>
+<div class="paragraph">
+<p>Erwartete Ergebnisse:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Kontextdiagramm</p>
+</li>
+<li>
+<p>Kurze Beschreibungen zu den gezeigten Akteuren und Systemen (jeweils 2-3 Sätze)</p>
+</li>
+<li>
+<p>Angabe des Kommunikationsmechanismus als Beschriftung an den Verbindungen zwischen den gezeigten Knoten</p>
+</li>
+<li>
+<p>Übersicht über die zugekauften und Open Source Teile</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_4_fachliche_strukturierung">Teilaufgabe 4 – Fachliche Strukturierung</h3>
+<div class="paragraph">
+<p>Erarbeiten und visualisieren Sie eine grobe fachliche Strukturierung des BigSpender-Systems.
+Benennen Sie einzelne Systemteile und deren Verantwortlichkeiten und definieren Sie, wie die einzelnen Teile interagieren.
+Wählen Sie für Ihre Darstellung eine angemessene Granularitätsstufe.</p>
+</div>
+<div class="paragraph">
+<p>Erwartete Ergebnisse:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Fachliche Bausteinsicht mit der Zerlegung des Systems in fachliche Subsysteme</p>
+</li>
+<li>
+<p>Visualisierung inklusive Abhängigkeiten</p>
+</li>
+<li>
+<p>Kurze Beschreibungen zu den Verantwortlichkeiten der gezeigten Bausteine (jeweils 2-3 Sätze)</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_5_technologie_entscheidungen">Teilaufgabe 5 – Technologie-Entscheidungen</h3>
+<div class="paragraph">
+<p>Legen Sie einen Technologiestack grob fest, der Ihren Entwurf auf reale IT abbildet und beschreiben Sie ihn (Programmiersprachen, Betriebssysteme, Datenbanktechnologien, Kommunikationsmechanismen, usw.).</p>
+</div>
+<div class="paragraph">
+<p>Erklären und begründen Sie dann, wie Sie die Qualitätsziele, die Sie in Teilaufgabe 1 ermittelt haben, technisch sicherstellen und welche Elemente und Mechanismen, die Ihr Technologiestack anbietet, Sie in Ihrer Lösung einsetzen.</p>
+</div>
+<div class="paragraph">
+<p>Um es möglichst konkret zu machen, greifen Sie bitte <strong>eine</strong> Interaktion eines Benutzers mit dem BigSpender-System heraus und beschreiben Sie genau, wie sie abläuft und welche Teile des Systems dabei involviert sind.
+Zeigen Sie dabei auf, welche dieser involvierten Teile Sie in Ihrer Lösung für die Einhaltung der Qualitätsziele verantwortlich gemacht haben und wie diese Teile die Einhaltung der Qualitätsziele tatsächlich sicherstellen.</p>
+</div>
+<div class="paragraph">
+<p>Liefern Sie darüber hinaus eine tabellarische Schritt-für-Schritt-Darstellung des Ablaufs der <strong>einen</strong> Interaktion, wobei jede Zeile der Tabelle jeweils einen Schritt im System beschreibt.
+Drei Spalten der Tabelle beantworten für jeden dieser Schritte jeweils die folgenden Fragen:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Was passiert in diesem Schritt?</p>
+</li>
+<li>
+<p>Welche Teile des Systems sind beteiligt? (z.B. Angabe der fachlichen Komponenten, Infrastrukturkomponenten, Frameworks, Schichten im System, etc.)</p>
+</li>
+<li>
+<p>Welchen Beitrag zur Erreichung der Qualitätsziele leisten diese Systemteile in diesem Schritt?</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>Es soll daraus erkennbar werden, welche Strategien Sie zur Sicherstellung der Qualitätsziele gewählt haben und welches „Konzert der Systemteile“ Sie dafür stattfinden lassen.</p>
+</div>
+<div class="paragraph">
+<p>Je nachdem, welchen Technologiestack Sie gewählt haben, werden sich die folgenden Aspekte unterschiedlich auswirken:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Client-Technologien: Oberflächen, Bearbeitung von Benutzereingaben</p>
+</li>
+<li>
+<p>Server-Technologien: Request-Bearbeitung, Workflow-Steuerung</p>
+</li>
+<li>
+<p>Persistenztechnologien: Speicherung, Sicherstellung der Daten-Integrität</p>
+</li>
+<li>
+<p>Kommunikationstechnologien: Clients zu Server, Server zu Fremdsystemen</p>
+</li>
+<li>
+<p>Sicherheitstechnologien: Authentisierung, Autorisierung, Mandantenfähigkeit</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Wählen Sie eine geeignete Darstellung des Technologie-Stacks und stellen Sie sicher, dass nachvollzogen werden kann, wie die Technologie verwendet wird.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_teilaufgabe_6_bewertung">Teilaufgabe 6 – Bewertung</h3>
+<div class="paragraph">
+<p>Identifizieren Sie aus Ihren Qualitätsszenarios (Teilaufgabe 1) die Top-5 risikoreichsten und wichtigsten Szenarios und decken Sie diese jeweils mit Entscheidungen ab bzw. verweisen Sie auf bereits getroffene Entscheidungen.</p>
+</div>
+<div class="paragraph">
+<p>Erwartete Ergebnisse:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Liste der (aus Ihrer) Sicht Top-5 risikoreichsten und wichtigsten Szenarios</p>
+</li>
+<li>
+<p>Begründung, warum Sie genau diese Szenarios ausgewählt haben</p>
+</li>
+<li>
+<p>Pro Szenario eine kurze textuelle Diskussion, in der Sie</p>
+<div class="ulist">
+<ul>
+<li>
+<p>auf zentrale Entscheidungen Ihrer Architektur verweisen, die dieses Szenario adressieren,</p>
+</li>
+<li>
+<p>ggf. bisher nicht dargestellte Entscheidungen nachreichen</p>
+</li>
+<li>
+<p>etwaigen Risiken begegnen</p>
+</li>
+<li>
+<p>etwaige Kompromisse aufzeigen</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_beachten_sie_für_ihre_lösung">Beachten Sie für Ihre Lösung</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Es gelten die allgemeinen Prüfkriterien (siehe Webseite iSAQB), diese machen beispielsweise Aussagen zu Form und Umfang Ihrer Lösung.</p>
+</li>
+<li>
+<p>Es wird nicht erwartet, dass Sie die Lösung bis ins kleinste Detail entwerfen.
+Die aus Ihrer Sicht zentralen Fragestellungen sollten aber bearbeitet werden und wenn möglich auch beantwortet werden.</p>
+</li>
+</ul>
+</div>
+<div class="sect3">
+<h4 id="_so_sollten_sie_mit_offenen_punkten_umgehen">So sollten Sie mit offenen Punkten umgehen</h4>
+<div class="paragraph">
+<p>In dieser Aufgabenstellung sind Anforderungen teilweise unscharf oder ungenau formuliert – wie in vielen realen Systemen auch.
+Entgegen der Realität haben Sie für die Aufgabe allerdings keine echten Stakeholder zur Klärung dieser Fragen zur Verfügung.
+In solchen Fällen empfehlen wir:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Treffen Sie Annahmen – und begründen diese.</p>
+</li>
+<li>
+<p>Falls Sie über entsprechende Hintergrundinformationen verfügen, dürfen Sie diese (unter Angabe von Quellen) gerne verwenden.</p>
+</li>
+<li>
+<p>Falls offene Punkte aus Ihrer Sicht technische Risiken enthalten, oder sogar die Erreichung der Geschäftsziele gefährden, sollten Sie das ausdrücklich kennzeichnen.
+Vorschläge zur Minderung solcher Risiken sind gerne gesehen.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<div id="footer-text">
+ 2026.1-rev1-DE<br>
+Last updated 2026-12-28 20:51:41 UTC
+</div>
+</div>
+<script src="html-theme/isaqb-theme.js" defer></script>
+</body>
+</html>

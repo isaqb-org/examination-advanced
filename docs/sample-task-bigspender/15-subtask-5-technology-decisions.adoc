@@ -3,7 +3,7 @@
 
 Legen Sie einen Technologiestack grob fest, der Ihren Entwurf auf reale IT abbildet und beschreiben Sie ihn (Programmiersprachen, Betriebssysteme, Datenbanktechnologien, Kommunikationsmechanismen, usw.).
 
-Erklären und begründen Sie dann, wie Sie die Qualitätsziele, die Sie in Teilaufgabe 1 ermittelt haben, technisch sicherstellen welche Elemente und Mechanismen, die Ihr Technologiestack anbietet, Sie in Ihrer Lösung einsetzen.
+Erklären und begründen Sie dann, wie Sie die Qualitätsziele, die Sie in Teilaufgabe 1 ermittelt haben, technisch sicherstellen und welche Elemente und Mechanismen, die Ihr Technologiestack anbietet, Sie in Ihrer Lösung einsetzen.
 
 Um es möglichst konkret zu machen, greifen Sie bitte *eine* Interaktion eines Benutzers mit dem BigSpender-System heraus und beschreiben Sie genau, wie sie abläuft und welche Teile des Systems dabei involviert sind.
 Zeigen Sie dabei auf, welche dieser involvierten Teile Sie in Ihrer Lösung für die Einhaltung der Qualitätsziele verantwortlich gemacht haben und wie diese Teile die Einhaltung der Qualitätsziele tatsächlich sicherstellen.

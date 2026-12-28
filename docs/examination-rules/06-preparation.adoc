@@ -6,7 +6,7 @@ Es wird empfohlen, dass die zu prüfende Person ihre Prüfung zunächst grob pla
 === Bestandsaufnahme
 
 Die zu prüfende Person schaut zunächst nach, ob sie CPSA-A-akkreditierte Schulungen besucht hat (Nachweis des Besuchs erforderlich) und wie viele der für die Zertifizierung zum CPSA-A erforderlichen Credit Points sie schon nachweisen kann.
-Die aktuelle Liste der für die CPSA-A-Zertifizierung akkreditierten Schulungen findet sich auf der link:https://www.isaqb.org/de/zertifizierungen/zertifizierungen-uebersicht/cpsa-advanced-level/#modules[Webseite zum Advanced-Level].
+Die aktuelle Liste der für die CPSA-A-Zertifizierung akkreditierten Schulungen findet sich auf der link:https://www.isaqb.org/de/zertifizierungen/zertifizierungen-uebersicht/cpsa-advanced-level/[Webseite zum Advanced-Level].
 
 === Suche nach CPSA-A-akkreditierten Schulungen
 
@@ -31,7 +31,7 @@ It is recommended that the examinee first roughly plans their examination, atten
 === Stock-check
 
 To begin with, the examinee checks whether they have attended any CPSA-A-accredited training courses (proof of attendance required) and how many of the credit points required for CPSA-A certification they have achieved to date.
-An up-to-date list of training recognized for CPSA-A certification is available on the link:https://www.isaqb.org/certifications/cpsa-certifications/cpsa-advanced-level/#modules[Advanced Level web page].
+An up-to-date list of training recognized for CPSA-A certification is available on the link:https://www.isaqb.org/certifications/cpsa-certifications/cpsa-advanced-level/[Advanced Level web page].
 
 === Search for CPSA-A-accredited training
 

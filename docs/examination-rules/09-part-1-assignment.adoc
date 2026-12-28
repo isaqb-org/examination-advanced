@@ -10,7 +10,7 @@ Nach Einreichung der Voraussetzungen zur Zertifizierung wird die Zertifizierungs
 
 === Musteraufgabe
 
-Damit die zu prüfende Person weiß, was in etwa auf sie zukommt, findet sie hier eine link:https://www.isaqb.org/de/wp-content/uploads/sites/2/2026/04/cpsa-a-aufgabe-BigSpender-1.5.pdf[Musteraufgabe].
+Damit die zu prüfende Person weiß, was in etwa auf sie zukommt, findet sie hier eine link:https://public.isaqb.org/examination-advanced/sample-task-bigspender-de.pdf[Musteraufgabe].
 Dabei handelt es sich um eine Aufgabe, die aktuell nicht mehr in Verwendung ist – aber denselben Regeln und Kriterien unterliegt und unterlag wie die derzeit aktuellen Aufgaben.
 
 === Anforderungen an die Ausarbeitung
@@ -141,7 +141,7 @@ Upon submission of evidence of positive certification requirements, the certific
 
 === Sample Task
 
-To learn what to expect, the examinee can find a link:https://www.isaqb.org/wp-content/uploads/2025/08/cpsa-a-task-BigSpender-1.5.pdf[sample task] here.
+To learn what to expect, the examinee can find a link:https://public.isaqb.org/examination-advanced/sample-task-bigspender-en.pdf[sample task] here.
 This is a task that is currently no longer in use – but is and was subject to the same rules and criteria as the current tasks.
 
 === Development requirements

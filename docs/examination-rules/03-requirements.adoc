@@ -60,5 +60,5 @@ Examples:
 * Josef E. has completed the modules Architecture Evaluation (20 CPs, methodical), Architecture Documentation (20 CPs, methodical), and Web Architecture (30 CPs, technological).
 The resulting total score of 70 CPs is not sufficient for CPSA-A certification, as 10 CPs are missing in communicative competence.
 * Hannah A. attended the Web Architecture course, for which the iSAQB awards 30 CPs of technical competence.
-By completing the modules Architecture Evaluation (20 CPs, methodical), Architecture Documentation (20 CPs, methodical), and Soft Skills (30 CPs, communicative), Hannah A. has gained more than the 70 CPs required.
+By completing the modules Architecture Evaluation (20 CPs, methodical), Architecture Documentation (20 CPs, methodical), and Soft Skills (30 CPs, communicative), Hannah A. has gained more than the 70 CPs required and has at least 10 CPs in each area of competence.
 // end::EN[]

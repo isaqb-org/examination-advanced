@@ -19,7 +19,7 @@ Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.
 // end::DE[]
 
 // tag::EN[]
-=== Examplary user stories
+=== Exemplary user stories
 
 The following user stories provide an impression of the required functionality.
 

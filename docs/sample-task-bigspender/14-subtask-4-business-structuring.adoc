@@ -1,0 +1,27 @@
+// tag::DE[]
+=== Teilaufgabe 4 – Fachliche Strukturierung
+
+Erarbeiten und visualisieren Sie eine grobe fachliche Strukturierung des BigSpender-Systems.
+Benennen Sie einzelne Systemteile und deren Verantwortlichkeiten und definieren Sie, wie die einzelnen Teile interagieren.
+Wählen Sie für Ihre Darstellung eine angemessene Granularitätsstufe.
+
+Erwartete Ergebnisse:
+
+* Fachliche Bausteinsicht mit der Zerlegung des Systems in fachliche Subsysteme
+* Visualisierung inklusive Abhängigkeiten
+* Kurze Beschreibungen zu den Verantwortlichkeiten der gezeigten Bausteine (jeweils 2-3 Sätze)
+// end::DE[]
+
+// tag::EN[]
+=== Subtask 4 – Business structuring
+
+Develop and visualize a rough business structuring of the BigSpender system.
+Name the individual system parts and their responsibilities and define how the individual parts interact.
+Select a suitable level of granularity for the presentation.
+
+Expected results:
+
+* Business building block view with the decomposition of the system into business subsystems
+* Visualization including dependencies
+* Short descriptions of the responsibilities of the building blocks shown (each 2-3 sentences)
+// end::EN[]

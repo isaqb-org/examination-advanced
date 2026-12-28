@@ -1,0 +1,11 @@
+// tag::DE[]
+== Prüfungsregeln
+
+Dieses Dokument regelt die Prüfung zum Certified Professional for Software Architecture – Advanced Level (CPSA-A).
+// end::DE[]
+
+// tag::EN[]
+== Examination rules
+
+This document regulates the examination for the Certified Professional for Software Architecture – Advanced Level (CPSA-A).
+// end::EN[]

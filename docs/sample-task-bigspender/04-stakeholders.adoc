@@ -1,0 +1,19 @@
+// tag::DE[]
+=== Stakeholder
+
+* Benutzer des Systems
+* Rechenzentrum, das die Lösung betreibt
+* Chef der Finanzen (CFO)
+* Kunden
+* Entwicklungsteam
+// end::DE[]
+
+// tag::EN[]
+=== Stakeholders
+
+* Users of the system
+* Data center that operates the solution
+* Chief Financial Officer (CFO)
+* Customers
+* Development team
+// end::EN[]

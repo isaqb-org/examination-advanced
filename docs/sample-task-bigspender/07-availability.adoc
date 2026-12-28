@@ -1,0 +1,11 @@
+// tag::DE[]
+=== Verfügbarkeit des Systems
+
+Wenn eines der externen Systeme (Gehaltsabrechnung, Dokumentenarchiv oder Rechnungen) einmal nicht verfügbar sein sollte, muss BigSpender trotzdem korrekt weiterarbeiten.
+// end::DE[]
+
+// tag::EN[]
+=== Availability of the system
+
+If one of the external systems (payroll, document archive, or invoices) is unavailable, BigSpender must nevertheless continue to work correctly.
+// end::EN[]

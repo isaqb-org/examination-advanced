@@ -1,0 +1,17 @@
+// tag::DE[]
+== Aufbau der Prüfung
+
+Die Prüfung besteht aus zwei Teilen:
+
+Teil 1: Die Hausarbeit +
+Teil 2: Mündliche Prüfung/Verteidigung der Hausarbeit
+// end::DE[]
+
+// tag::EN[]
+== Examination structure
+
+The examination consists of two parts:
+
+Part 1: Assignment (paper) +
+Part 2: Oral examination/Defense of the assignment
+// end::EN[]

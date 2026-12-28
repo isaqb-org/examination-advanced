@@ -1,0 +1,25 @@
+// tag::DE[]
+== Teil 2 der Prüfung: Verteidigung der Hausarbeit
+
+Im zweiten Schritt führen beide Prüfende mit der zu prüfenden Person eine mündliche Prüfung durch.
+Dabei muss die zu prüfende Person den Entwurf und die getroffenen Entwurfsentscheidungen erläutern und gegenüber Fragen der Prüfenden verteidigen.
+Das Ergebnis der mündlichen Prüfung entscheidet über das Bestehen der Advanced-Level-Prüfung.
+
+Die mündliche Prüfung hat eine Regeldauer von 60 Minuten.
+Die Prüfenden sind berechtigt, die Prüfungsdauer nach eigenem Ermessen zu verlängern, um ein für die Erlangung der Advanced-Level-Zertifizierung ausreichendes Verständnis der zu prüfenden Person beurteilen zu können.
+
+Die beiden Prüfenden entscheiden nach der mündlichen Prüfung über den Erfolg der Prüfung.
+Das Ergebnis wird der zu prüfenden Person innerhalb von 2 Tagen durch die Zertifizierungsstelle mitgeteilt.
+// end::DE[]
+
+// tag::EN[]
+== Part 2 of the examination: Defense of the assignment
+
+In the second step, both examiners conduct an oral examination with the examinee.
+The examinee must explain the design and the design decisions made and defend them in response to questions from the examiners.
+The result of the oral examination determines whether the Advanced Level examination has been passed.
+The oral examination normally lasts 60 minutes.
+The examiners are entitled to extend the examination duration at their discretion to assess whether the examinee has sufficient understanding to obtain Advanced Level certification.
+After the oral examination, the two examiners decide whether the examination has been passed.
+The certification body will inform the examinee of the result within two days.
+// end::EN[]

@@ -1,0 +1,11 @@
+include::setup.adoc[]
+
+ifeval::["{language}" == "DE"]
+:curriculum-header-title: CPSA-A Abschlussaufgabe – BigSpender
+:hyphens: de
+endif::[]
+
+ifeval::["{language}" == "EN"]
+:curriculum-header-title: CPSA-A Final Task – BigSpender
+:hyphens: en_US
+endif::[]

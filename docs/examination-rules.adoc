@@ -1,0 +1,52 @@
+// The attributes set in this file are needed by all others: include it first.
+include::config/setup_examination-rules.adoc[]
+
+ifeval::["{language}" == "DE"]
+= Prüfungsregeln Certified Professional for Software Architecture (CPSA)^(R)^{title-break}**Advanced Level**
+:toc-title: Inhaltsverzeichnis
+endif::[]
+ifeval::["{language}" == "EN"]
+= Examination Rules Certified Professional for Software Architecture (CPSA)^(R)^{title-break}**Advanced Level**
+endif::[]
+include::config/i18n-definitions.adoc[tags={language}]
+
+<<<
+ifeval::["{language}" == "DE"]
+*Datum:* 2026-09-02 +
+*Verteilung:* öffentlich +
+*Status:* freigegeben
+endif::[]
+ifeval::["{language}" == "EN"]
+*Date:* 2026-09-02 +
+*Distribution:* public +
+*Status:* released
+endif::[]
+
+:sectnums!:
+include::examination-rules/00-copyright.adoc[{include_configuration}]
+
+<<<
+toc::[]
+
+<<<
+include::examination-rules/01-scope.adoc[{include_configuration}]
+
+include::examination-rules/02-competence-areas.adoc[{include_configuration}]
+
+include::examination-rules/03-requirements.adoc[{include_configuration}]
+
+include::examination-rules/04-cost.adoc[{include_configuration}]
+
+include::examination-rules/05-parties.adoc[{include_configuration}]
+
+include::examination-rules/06-preparation.adoc[{include_configuration}]
+
+include::examination-rules/07-registration.adoc[{include_configuration}]
+
+include::examination-rules/08-structure.adoc[{include_configuration}]
+
+include::examination-rules/09-part-1-assignment.adoc[{include_configuration}]
+
+include::examination-rules/10-part-2-defense.adoc[{include_configuration}]
+
+include::examination-rules/11-passing.adoc[{include_configuration}]

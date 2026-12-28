@@ -1,0 +1,29 @@
+// tag::DE[]
+=== Teilaufgabe 1 – Qualitätsanforderungen
+
+Leiten Sie Qualitätsszenarios aus dem Fallbeispiel ab und ordnen Sie diesen eine fachliche Wichtigkeit zu.
+Erstellen Sie einen Qualitätsbaum, der den Zusammenhang mit den relevanten Qualitätsmerkmalen zeigt.
+Filtern Sie die wichtigsten Qualitätsziele heraus und gewichten Sie diese.
+Stellen Sie bitte dar, welche Qualitätsmerkmale von welchen Qualitätsszenarien beeinflusst werden.
+
+Erwartete Ergebnisse:
+
+* 3-5 Qualitätsziele als Tabelle, pro Ziel Qualitätsmerkmal und kurze Motivation des Zieles (2-3 Sätze pro Ziel) sowie die Gewichtung des Ziels
+* Ein ausformuliertes Qualitätsszenario pro Qualitätsziel, jeweils mit fachlicher Wichtigkeit
+* 1 Qualitätsbaum als Grafik
+// end::DE[]
+
+// tag::EN[]
+=== Subtask 1 – Quality requirements
+
+Derive quality scenarios from the case study and allocate content-related importance to them.
+Create a utility tree showing the connection with the relevant business features.
+Filter out the most important quality goals and give these a weighting.
+Please show which quality features are influenced by which quality scenarios.
+
+Expected results:
+
+* 3-5 quality goals as a table, quality feature for each objective and brief motivation behind the objective (2-3 sentences per objective) as well as the weighting of the objective
+* A formulated quality scenario per quality goal, each with business importance
+* 1 utility tree as a graphic
+// end::EN[]

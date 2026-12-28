@@ -1,0 +1,31 @@
+// tag::DE[]
+=== Teilaufgabe 6 – Bewertung
+
+Identifizieren Sie aus Ihren Qualitätsszenarios (Teilaufgabe 1) die Top-5 risikoreichsten und wichtigsten Szenarios und decken Sie diese jeweils mit Entscheidungen ab bzw. verweisen Sie auf bereits getroffene Entscheidungen.
+
+Erwartete Ergebnisse:
+
+* Liste der (aus Ihrer) Sicht Top-5 risikoreichsten und wichtigsten Szenarios
+* Begründung, warum Sie genau diese Szenarios ausgewählt haben
+* Pro Szenario eine kurze textuelle Diskussion, in der Sie
+** auf zentrale Entscheidungen Ihrer Architektur verweisen, die dieses Szenario adressieren,
+** ggf. bisher nicht dargestellte Entscheidungen nachreichen
+** etwaigen Risiken begegnen
+** etwaige Kompromisse aufzeigen
+// end::DE[]
+
+// tag::EN[]
+=== Subtask 6 – Evaluation
+
+Identify from your quality scenarios (subtask 1) the top 5 riskiest and most important scenarios and cover each of these with decisions or refer to decisions that have already been made.
+
+Expected results:
+
+* List of (in your view) the top 5 riskiest and most important scenarios
+* Rationale as to why you have selected these specific scenarios
+* For each scenario, a short textual discussion in which you
+** Refer to central decisions in your architecture that address this scenario,
+** Submit any decisions that have not yet been presented, where applicable
+** Counter any risks
+** Highlight any tradeoffs
+// end::EN[]

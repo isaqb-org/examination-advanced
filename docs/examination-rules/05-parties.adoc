@@ -1,0 +1,21 @@
+// tag::DE[]
+== Beteiligte am Prüfungsprozess
+
+Am CPSA-A-Prüfungsprozess sind die folgenden Parteien oder Personen beteiligt:
+
+* Die zu prüfende Person
+* Die Zertifizierungsstelle
+* Die Prüfenden
+* Die Arbeitsgruppe Advanced Level im iSAQB e. V.
+// end::DE[]
+
+// tag::EN[]
+== Parties involved in the examination process
+
+The following individuals or parties are involved in the CPSA-A examination process:
+
+* The examinee
+* The certification body
+* The examiners
+* The working group Advanced Level within the iSAQB e. V.
+// end::EN[]

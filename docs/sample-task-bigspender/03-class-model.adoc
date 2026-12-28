@@ -1,0 +1,67 @@
+// tag::DE[]
+=== Fachklassenmodell und Glossar
+
+Das folgende Diagramm stammt aus einer ersten Analysesitzung mit dem Kunden und gibt einen (noch sehr einfachen und unvollständigen) Überblick über die Fachlichkeit.
+
+image::bigspender-classes-de.png[Fachklassenmodell von BigSpender,pdfwidth=100%]
+
+[cols="1,3",options="header"]
+|===
+| Begriff | Erläuterung
+
+| Spesenritter
+| Mitarbeiter, der Spesen verursacht hat
+
+| Vorgang
+| Anlass, dem mehrere Spesenbelege zuzuordnen sind, z.B. eine Reise zum Projekteinsatz, ein Messebesuch oder eine Vertriebsaktion
+
+| Beleg
+| Eine Quittung über ausgegebenes Geld, z.B. ein Flugticket, ein Bahnticket, eine Taxiquittung, eine Hotelrechnung, ein Restaurantbeleg
+
+| Kostenstelle
+| Buchhaltungsobjekt mit der Aufgabe, Kosten zu sammeln, die einem bestimmten Thema, einer Kostenart, einem Zeitraum oder einer Abteilung zuzuordnen sind
+
+| Kunde
+| Person, die für die Leistungen der Big AG bezahlen muss
+
+| Beratungsprojekt
+| Ein Projekt, in dem Consultants der Big AG tätig sind
+
+| Rechnung
+| Eine Zusammenstellung der Leistungen, die im Rahmen eines Beratungsprojektes erbracht wurden, zusammen mit Angaben über das Honorar und die Spesen
+|===
+// end::DE[]
+
+// tag::EN[]
+=== Class model and glossary
+
+The following diagram comes from an initial analysis session with the customer and offers an (as yet very simple and incomplete) overview of the business.
+
+image::bigspender-classes-en.png[Class model of BigSpender,pdfwidth=100%]
+
+[cols="1,3",options="header"]
+|===
+| Term | Explanation
+
+| Expense account squanderer
+| Employee who has incurred expenses
+
+| Operation
+| Occasion to which several expense receipts are to be allocated, e. g., a trip to work on a project, a visit to a trade fair, or a sales campaign
+
+| Receipt
+| A document showing money spent, e. g., an airline ticket, a train ticket, a taxi receipt, a hotel bill, a restaurant bill
+
+| Cost center
+| Accounting object with the task of collecting costs that are to be allocated to a certain topic, cost type, period of time, or department
+
+| Customer
+| The person who must pay for the services of BIG PLC
+
+| Consulting project
+| A project involving consultants from BIG PLC
+
+| Invoice
+| A combination of services that have been rendered as part of a consulting project, together with information about the fee and expenses
+|===
+// end::EN[]

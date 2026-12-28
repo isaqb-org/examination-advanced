@@ -1,0 +1,39 @@
+// tag::DE[]
+=== Exemplarische User Stories
+
+Die folgenden User Stories vermitteln einen Eindruck über die geforderte Funktionalität.
+
+* Als Beleg-Scanner möchte ich Spesenbelege einscannen, im System ablegen und einer Kostenstelle zuordnen.
+* Als Beleg-Scanner möchte ich zusätzliche Reisedaten im System ablegen und zum eingescannten Beleg zuordnen.
+* Als Spesenritter möchte ich in meinem Spesenkonto erkennen können, welche meiner Belege schon erfasst wurden, welche genehmigt wurden und welche schon ausgezahlt sind.
+* Als Genehmiger möchte ich per E-Mail über einen zu genehmigenden Vorgang informiert werden, aber nur wenn dessen Spesenbetrag ein eingestelltes Limit überschreitet.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.
+* Als Genehmiger möchte ich eine Rückfrage zu einem Vorgang an den Spesenritter stellen können.
+* Als Genehmiger möchte ich per E-Mail benachrichtigt werden, sobald ein Spesenritter meine Rückfrage beantwortet hat.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.
+* Als Spesenritter möchte ich per E-Mail benachrichtigt werden, wenn es im Genehmigungsprozess zu einem meiner Vorgänge Rückfragen gibt.
+Mit einem Klick in die E-Mail möchte ich gleich zum Vorgang gelangen.
+* Als Revisor möchte ich zu einer Kundenrechnung, die mir zur Prüfung vorgelegt wird, sofort die zugehörigen Spesenbelege finden und lesbar angezeigt bekommen, um sie mit der Rechnung vergleichen zu können.
+* Als Revisor möchte ich eine Rückfrage zu existierenden Spesen stellen können. (Hinweis: Vom Prinzip her wie beim Genehmiger realisieren, der Umgang mit E-Mails und Vorgängen im System ist analog).
+* Als Fachlicher Admin möchte ich Steuervorschriften im System hinterlegen oder ändern.
+// end::DE[]
+
+// tag::EN[]
+=== Examplary user stories
+
+The following user stories provide an impression of the required functionality.
+
+* As a receipt scanner, I want to scan expense receipts in, save them in the system, and allocate them to a cost center.
+* As a receipt scanner, I want to save additional travel data in the system and allocate it to the scanned receipt.
+* As an expense account squanderer, I want to be able to look in my account to see which of my receipts have already been recorded, which have been approved, and which have already been paid out.
+* As an approver, I want to be informed by e-mail about any operation that needs approval, but only if the expense amount exceeds a specified limit.
+I want to access the operation with just one click in the e-mail.
+* As an approver, I want to be able to send a query about an operation to the expense account squanderer.
+* As an approver, I want to be notified by e-mail once an expense account squanderer has responded to my query.
+I want to access the operation with just one click in the e-mail.
+* As an expense account squanderer, I want to be notified by e-mail when there are queries about one of my operations in the approval process.
+I want to access the operation with just one click in the e-mail.
+* As an auditor, when I’m presented with a customer invoice for auditing, I want to be able to immediately find the associated expense receipts and have them displayed in a readable form so that I can compare them with the invoice.
+* As an auditor, I want to be able to send a query about existing expenses. (Note: in principle, implement as for the approver, the handling of e-mails and operations in the system is analogous).
+* As a Business Admin, I want to save or change tax regulations in the system.
+// end::EN[]

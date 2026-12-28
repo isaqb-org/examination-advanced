@@ -1,0 +1,18 @@
+// tag::DE[]
+*© (Copyright), International Software Architecture Qualification Board e. V. (iSAQB^(R)^ e. V.) 2026*
+
+Grundsätzlich weisen wir darauf hin, dass die vorliegende Prüfungsordnung urheberrechtlich geschützt ist.
+Alle Rechte an diesen Copyrights stehen ausschließlich dem International Software Architecture Qualification Board e. V. (iSAQB^(R)^ e. V.) zu.
+
+Die Abkürzung "e. V." ist Teil des offiziellen Namens des iSAQB und steht für "eingetragener Verein", der seinen Status als juristische Person nach deutschem Recht beschreibt.
+Der Einfachheit halber wird iSAQB e. V. im Folgenden ohne die Verwendung dieser Abkürzung als iSAQB bezeichnet.
+// end::DE[]
+
+// tag::EN[]
+*© (Copyright), International Software Architecture Qualification Board e. V. (iSAQB^(R)^ e. V.) 2026*
+
+We stress that, as a matter of principle, these examination rules are protected by copyright—the International Software Architecture Qualification Board e. V. (iSAQB^(R)^ e. V.) has exclusive entitlement to these copyrights.
+
+The abbreviation "e. V." is part of the iSAQB’s official name and stands for "eingetragener Verein" (registered association), which describes its status as a legal entity according to German law.
+For the purpose of simplicity, iSAQB e. V. shall hereafter be referred to as iSAQB without the use of said abbreviation.
+// end::EN[]

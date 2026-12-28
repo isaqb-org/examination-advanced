@@ -1,0 +1,47 @@
+// tag::DE[]
+== Kompetenzbereiche und Modulkonzept
+
+=== Flexible Ausbildungswege
+
+Teilnehmende am CPSA-A-Zertifizierungsprogramm können sich aus drei Kompetenzbereichen individuell ihren Ausbildungsweg zusammenstellen.
+Als Voraussetzung zur Prüfung müssen Teilnehmende mindestens 70 Credit Points aus drei Kompetenzbereichen nachweisen, wobei jeder Kompetenzbereich mit mindestens 10 Credit Points abgedeckt sein muss.
+Durch welche Kombination von Modulen diese Punkte erreicht werden, bleibt den Teilnehmenden freigestellt.
+
+=== Modulkonzept
+
+Für jeden dieser Kompetenzbereiche gibt es verschiedene Schulungsmodule, deren Lehrpläne durch das iSAQB definiert werden.
+Zu jedem Modul gibt es eine Anzahl Credit Points aus den drei Kompetenzbereichen.
+Die genaue Zuordnung von Credit Points zu den Modulen finden Sie auf der link:https://www.isaqb.org/de/zertifizierungen/zertifizierungen-uebersicht/advanced-level/[Advanced-Level-Webseite].
+
+=== Drei Kompetenzbereiche
+
+Das iSAQB definiert für den CPSA-A Lehrpläne in den folgenden drei Kompetenzbereichen:
+
+* *Technische Kompetenz:* Kenntnis und Anwendung von Technologien zur Lösung von Entwurfsaufgaben.
+* *Methodische Kompetenz:* Systematisches Vorgehen bei Architekturaufgaben, unabhängig von Technologien.
+* *Kommunikative Kompetenz:* Fähigkeiten zur produktiven Zusammenarbeit mit unterschiedlichen Stakeholdern, Kommunikation, Präsentation, Argumentation und Moderation.
+// end::DE[]
+
+// tag::EN[]
+== Areas of competence and modular concept
+
+=== Flexible training pathways
+
+Participants of the CPSA-A certification program can choose their individual training pathway from three areas of competence.
+As a prerequisite for the examination, examinees must demonstrate at least 70 credit points from three areas of competence, whereby each area of competence must be covered by at least 10 credit points.
+It is up to the participants to decide which combination of modules is required to achieve these points.
+
+=== Modular concept
+
+For each of these areas of competence, there are different training modules whose curricula are defined by the iSAQB.
+For each module, there is a specific number of credit points from the three competence areas.
+The exact assignment of credit points to the modules can be found on the link:https://www.isaqb.org/certifications/cpsa-certifications/advanced-level/[Advanced Level web page].
+
+=== Three areas of competence
+
+The iSAQB defines curricula for the CPSA-A in the following three areas of competence:
+
+* *Technological competence:* Knowledge and implementation of technology solutions used in design tasks.
+* *Methodical competence:* A systematic approach to architectural tasks, regardless of the technologies used.
+* *Communicative competence:* Skills for productive cooperation with different stakeholders, communication, presentation, argumentation, and moderation.
+// end::EN[]

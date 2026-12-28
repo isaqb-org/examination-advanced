@@ -1,0 +1,38 @@
+// tag::DE[]
+=== Beachten Sie für Ihre Lösung
+
+* Es gelten die allgemeinen Prüfkriterien (siehe Webseite iSAQB), diese machen beispielsweise Aussagen zu Form und Umfang Ihrer Lösung.
+* Es wird nicht erwartet, dass Sie die Lösung bis ins kleinste Detail entwerfen.
+Die aus Ihrer Sicht zentralen Fragestellungen sollten aber bearbeitet werden und wenn möglich auch beantwortet werden.
+
+==== So sollten Sie mit offenen Punkten umgehen
+
+In dieser Aufgabenstellung sind Anforderungen teilweise unscharf oder ungenau formuliert – wie in vielen realen Systemen auch.
+Entgegen der Realität haben Sie für die Aufgabe allerdings keine echten Stakeholder zur Klärung dieser Fragen zur Verfügung.
+In solchen Fällen empfehlen wir:
+
+* Treffen Sie Annahmen – und begründen diese.
+* Falls Sie über entsprechende Hintergrundinformationen verfügen, dürfen Sie diese (unter Angabe von Quellen) gerne verwenden.
+* Falls offene Punkte aus Ihrer Sicht technische Risiken enthalten, oder sogar die Erreichung der Geschäftsziele gefährden, sollten Sie das ausdrücklich kennzeichnen.
+Vorschläge zur Minderung solcher Risiken sind gerne gesehen.
+// end::DE[]
+
+// tag::EN[]
+=== Bear in mind in your solution
+
+* The general examination criteria (see iSAQB website) apply.
+These make statements, for instance, about the form and extent of your solution.
+* You are not expected to design the solution right down to the smallest detail.
+The problems that you consider to be central should, however, be handled and, where possible, also resolved.
+
+==== How to handle open issues
+
+In this task definition, requirements are sometimes formulated in a vague or imprecise way – as is also the case in many real systems.
+Unlike reality, however, you have no real stakeholders available to clarify these questions during the task.
+In such cases, we recommend:
+
+* Make assumptions – and justify them.
+* If you have corresponding background information available to you, you are welcome to use this (stating the sources).
+* If you believe that open issues pose technical risks, or even jeopardize the achievement of the business objectives, you should expressly indicate them.
+Suggestions to minimize such risks are appreciated.
+// end::EN[]

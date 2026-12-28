@@ -1,0 +1,13 @@
+// tag::DE[]
+=== Technische Randbedingungen
+
+Das Intranet basiert auf Windows-Servern, das User Directory ist dementsprechend ein Active Directory von Microsoft.
+Die Browser verwenden NTLM zur Authentisierung der Benutzer.
+// end::DE[]
+
+// tag::EN[]
+=== Technical constraints
+
+The intranet is based on Windows servers, the user directory is accordingly a Microsoft Active Directory.
+The browsers use NTLM to authenticate the users.
+// end::EN[]

@@ -1,29 +1,25 @@
-# Changelog
+# Release notes
 
-Changes to the content of the official documents. Each document has its own version number.
+## Changes in 2026.1-rev1
 
-## Examination rules
+First release from AsciiDoc, with corrections.
 
-### Version 1.1, 28 December 2026
+### Examination rules
 
 - English: the example of Hannah A. says, as in German, that she has at least 10 credit points in each area of competence.
 - English: "Requirements for passing the examination" is a main chapter, as in German.
 - Both languages: the link to the sample task leads to public.isaqb.org.
 - Both languages: the link to the list of modules leads to the page itself, because the place it named on that page does not exist.
-- Both languages: the document now has a version number.
 
-### Version 1.0, 2 September 2026
-
-The published PDF files. They carry only the date, no version number.
-
-## Sample task "BigSpender"
-
-### Version 1.6, 28 December 2026
+### Sample task "BigSpender"
 
 - German, subtask 5: missing "und" added.
 - English: "Exemplary" instead of "Examplary" in a heading.
 - English: missing arrowhead from "Consultant" to "Expense account squanderer" added in the class diagram.
 
-### Version 1.5, 20 May 2017
+## Published before this repository
 
-The published PDF files.
+The PDF files in `existing-docs`. They got these versions later, from the year they name.
+
+- `2026.1-rev0`: examination rules, 2 September 2026
+- `2017.1-rev0`: sample task "BigSpender", 20 May 2017, called version 1.5 in the document

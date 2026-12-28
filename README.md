@@ -6,9 +6,9 @@ This repository is public. Never add real examination tasks, reports or guidance
 
 ## Documents
 
-| Document | Source | Published so far |
+| Document | Source | Published before this repository |
 |---|---|---|
-| Examination rules, version 1.1, 28 December 2026 | [docs/examination-rules.adoc](docs/examination-rules.adoc) | PDF: [English](existing-docs/examination-rules-en.pdf), [German](existing-docs/examination-rules-de.pdf) |
+| Examination rules, 28 December 2026 | [docs/examination-rules.adoc](docs/examination-rules.adoc) | `2026.1-rev0`, 2 September 2026: [English](existing-docs/examination-rules-en.pdf), [German](existing-docs/examination-rules-de.pdf) |
 | Sample task "BigSpender" (information system), version 1.6, 28 December 2026 | [docs/sample-task-bigspender.adoc](docs/sample-task-bigspender.adoc) | PDF: [English](existing-docs/sample-task-bigspender-en.pdf), [German](existing-docs/sample-task-bigspender-de.pdf) |
 
 The AsciiDoc files were made from the PDF files. The [changelog](CHANGELOG.md) lists all changes since then.
@@ -29,9 +29,18 @@ Each chapter file holds both languages: German between `tag::DE[]` and `end::DE[
 
 When the content of a document changes:
 
-1. Give it a new version number and date, in both languages, at the top of its main file and in the table above.
-2. Describe the change in [CHANGELOG.md](CHANGELOG.md).
-3. Name the document, its new version and the change in the commit message. Use one commit per document.
+1. Give it a new date, in both languages, at the top of its main file and in the table above.
+2. Describe the change in [CHANGELOG.md](CHANGELOG.md), under the version of the next release.
+3. Name the document, the version and the change in the commit message. Use one commit per document.
+
+## Versions
+
+Versions look like those of the curricula: `YYYY.N-revN`, for example `2026.1-rev1`.
+
+- Corrections raise the last number: `2026.1-rev1`, `2026.1-rev2`.
+- Changed rules or tasks get a new version: `2027.1-rev0`.
+
+The version is the Git tag of the release. It applies to all documents in this repository, and the build prints it on the cover and in the footer. Never write it into a document by hand.
 
 ## Build
 
@@ -42,7 +51,7 @@ You need Docker. Clone with `git clone --recursive`, or run `git submodule updat
 ./curriculum-build.sh pdf DE     # only PDF, only German
 ```
 
-On Windows, use `curriculum-build.bat`. The results are in `build/`. The build is the same as in [examination-expert](https://github.com/isaqb-org/examination-expert), and `build.config` lists the documents. GitHub builds every pull request. A tag such as `2027.1-rev0` creates a release and publishes the documents.
+On Windows, use `curriculum-build.bat`. The results are in `build/`. The build is the same as in [examination-expert](https://github.com/isaqb-org/examination-expert), and `build.config` lists the documents. GitHub builds every pull request. A tag such as `2026.1-rev1` creates a release and publishes the documents.
 
 ## Related repositories
 

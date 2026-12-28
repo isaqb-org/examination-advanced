@@ -15,3 +15,15 @@ Changes to the content of the official documents. Each document has its own vers
 ### Version 1.0, 2 September 2026
 
 The published PDF files. They carry only the date, no version number.
+
+## Sample task "BigSpender"
+
+### Version 1.6, 28 December 2026
+
+- German, subtask 5: missing "und" added.
+- English: "Exemplary" instead of "Examplary" in a heading.
+- English: missing arrowhead from "Consultant" to "Expense account squanderer" added in the class diagram.
+
+### Version 1.5, 20 May 2017
+
+The published PDF files.

@@ -1,0 +1,264 @@
+// tag::DE[]
+=== Interview mit dem Auftraggeber – CFO Manfred Schneider
+
+Da Manfred Schneider als Auftraggeber fungiert, werden im folgenden Interview verbindliche Anforderungen an das System herausgestellt.
+
+*Frage:* Herr Schneider, was genau ist eigentlich BigSpender?
+
+*Antwort:* Durch BigSpender wollen wir endlich mit dem großen Aufwand für die Spesenabrechnung Schluss machen.
+Die Mitarbeiter sollen ihre Belege nach wie vor einfach abgeben können.
+Doch unsere Buchhaltungsabteilungen, die dadurch bisher völlig überlastet sind, sollen die Belege nur noch einscannen – alles Weitere soll das System für sie machen.
+
+Bisher müssen meine Leute in der Buchhaltung die Spesen genau untersuchen, den Steueranteil und den geldwerten Vorteil betrachten, nicht erstattbare Anteile bei den Verpflegungskosten berücksichtigen und dann den richtigen Betrag erstatten.
+Und das bei Steuervorschriften, die sich ständig verändern, einfach ein Alptraum! (macht ein schmerzvolles Gesicht)
+
+In Zukunft soll das Meiste davon das System machen.
+Die Mitarbeiter bekommen ihre Spesen erstattet oder bekommen eine Rückfrage, wenn noch etwas fehlt oder unklar ist.
+Die Kunden bekommen die Spesen für Consultants mit auf ihre Rechnung.
+Da ging bisher so manches schief, was wieder Aufwand für Rückfragen in der Buchhaltung machte.
+Das wollen wir jetzt abstellen.
+
+*F:* Was ist mit Daten, die nicht auf den eingescannten Belegen stehen und dennoch für das Finanzamt benötigt werden?
+
+*A:* Sie meinen Reisedauer, –ziel und dergleichen.
+Diese sollen beim Scannen des Beleges mit angegeben werden, bevor die Reise einer Kostenstelle zugeordnet wird.
+
+*F:* Fokussieren Sie sich mit BigSpender auf den deutschsprachigen Raum?
+
+*A:* Nein, das muss weltweit funktionieren!
+Sie wissen ja, wir haben an einem Standort bis zu 1000 Mitarbeiter und wir sind in 13 Ländern der Erde präsent, darunter die Amerikas, Europa, der Mittlere Osten und Asien.
+Unsere Consultants, die von Projekten in London, New York und Singapur zurückkehren, haben Spesen in verschiedenen Währungen gemacht.
+Das muss korrekt gebucht und umgerechnet werden.
+
+*F:* Was will ein typischer Benutzer?
+Was ist ihm wichtig?
+
+*A:* Die *Spesenritter* wollen ihre Belege „nur schnell eben“ loswerden und sich nicht weiter darum kümmern.
+Das sollen sie auch nicht, denn ihre Arbeitszeit bringt uns direkten Umsatz.
+Bis zu einem bestimmten Betrag, der pro Spesenritter oder pro Abteilung festgelegt wird, kann automatisch entschieden werden.
+
+Die Vorgesetzten wollen auf keinen Fall mit jedem einzelnen Vorgang belästigt werden, sondern nur oberhalb einer gewissen Größenordnung über die Genehmigung entscheiden.
+Die Grenze dafür ist natürlich von Abteilung zu Abteilung verschieden.
+Wenn ein *Genehmiger* nun eine Rückfrage an einen Spesenritter hat und die Antwort erst nach ein paar Tagen zurückkommt, möchte er sich natürlich nicht mehr durch die ganze Historie des Falles kämpfen müssen, sondern will vom System gleich gezeigt bekommen, worum es ging.
+Führungskräfte reservieren dafür nur sehr wenig Zeit und Platz im Kopf, das ist wichtig!
+
+Die *Revisoren* sind da anders.
+Sie sind „Erbsenzähler“ und wollen wirklich jedes Detail eines Vorgangs nachvollziehen können.
+Das müssen sie auch.
+Wenn das Finanzamt eine Betriebsprüfung bei einem unserer Kunden hatte und danach bei uns einen Vergleich der Spesen machen möchte, dann muss das schnell und trotzdem ganz genau und transparent erfolgen.
+Zumindest bei uns in Deutschland.
+In anderen Ländern herrschen mitunter andere Sitten – Sie verstehen doch, was ich meine?
+
+*F:* Ich denke schon, aber: Compliance ist doch auch dort ein Thema, oder nicht?
+
+*A:* Ganz richtig.
+Doch: Es reicht, wenn das System BigSpender die bzgl. der Spesenabrechnung relevanten Regeln beherrscht und wenn man sie bei Bedarf landesspezifisch anpassen kann.
+Man muss Compliance ja nicht an die große Glocke hängen, darf aber die *Revisoren* nicht aus den Augen verlieren.
+Unsere Hauptadressaten sind dennoch die *Spesenritter* und *Genehmiger*!
+
+*F:* Gibt es Fremdsysteme, die integriert werden müssen?
+
+*A:* Wir hatten da ja zusammen diesen Systemkontext gemalt.
+Unser *Gehaltssystem* muss integriert werden, damit die Mitarbeiter ihre Spesen zurückbekommen.
+Das *Rechnungssystem* muss ebenfalls angeschlossen sein, damit unsere Kunden die Spesen auf die Rechnung gesetzt bekommen.
+In unserem zentralen *User Directory* sind alle Mitarbeiter eingetragen.
+Da pro Person nur ein Passwort erforderlich sein darf, ist es wichtig, dass BigSpender das User Directory kontaktiert, sobald es um die Anmeldung eines Benutzers geht.
+Und last not least, unser *Dokumentenarchivsystem*.
+Das nutzen wir für alle Dokumente, die wir elektronisch aufheben wollen, also auch für die Spesenbelege.
+
+*F:* Wie sieht es mit den Benutzungsoberflächen aus?
+
+*A:* An sich interagieren die Benutzer an drei Stellen mit dem System: Der Beleg-Scanner schiebt die Belege in ein Lesegerät.
+Er braucht nur eine ganz einfache Oberfläche, mit der er zuordnen kann, von wem die Belege kommen und für welche Kostenstelle sie gedacht sind.
+Die zweite Oberfläche soll als Webseiten im Intranet liegen.
+Die Spesenritter informieren sich im Intranet, wie es in ihrem Spesenkonto aussieht und beantworten dort auch die Rückfragen der Genehmiger, die sie per E-Mail erhalten haben.
+Die Genehmiger arbeiten ebenfalls mit dieser Intranet-Web-Anwendung.
+Die dritte Stelle sind die E-Mails selbst: Für deren Inhalt müssen im System Vorlagen hinterlegt werden können, deren Platzhalter dann von BigSpender mit den echten Daten der Spesenvorgänge gefüllt werden.
+
+*F:* Das mit den E-Mails ist mir nicht ganz klar.
+Wie geht das denn genau?
+
+*A:* BigSpender verschickt E-Mails an die Beteiligten im Workflow.
+Wenn z.B. ein Genehmiger feststellt, dass in den eingereichten Spesenbelegen etwas nicht stimmt oder unvollständig ist, schreibt er ein paar Fragen dazu.
+BigSpender speichert die Fragen und benachrichtigt den Spesenritter per E-Mail, dass zu seinen Spesen eine Rückfrage vorliegt.
+In der E-Mail ist ein Link, der dem Spesenritter erlaubt, mit einem Klick zu dem betroffenen Vorgang im System zu gelangen.
+Der Spesenritter beantwortet die Fragen direkt in BigSpender und schließt die Antwort ab.
+In dem Moment schickt BigSpender wieder eine E-Mail an den, der die Frage gestellt hat, also den Genehmiger.
+So geht das hin und her, bis alles klar ist und der Genehmiger den Vorgang freigibt.
+
+*F:* Woran erkennt BigSpender, dass es über bestimmte Spesen selbst entscheiden kann und der Genehmiger gar nicht involviert werden muss?
+
+*A:* Dafür hinterlegt unser Fachlicher Administrator entsprechende Regeln.
+Er kann z.B. hinterlegen: „Wenn Spesen für Projekt X anfallen, die am Ende der Woche insgesamt kleiner als Y Euro sind, dann genehmige sofort und frage nicht nach.“ Oder umgekehrt: „Wenn Spesen entstehen, die mehr als 20% vom Wochendurchschnitt des Projektes Z abweichen, dann löse eine Frage an den Genehmiger aus.“ Dadurch werden unsere Genehmiger nicht mit jeder Kleinigkeit belästigt und sind trotzdem rechtzeitig eingebunden.
+
+*F:* Ist die Gestaltung der Intranet-Webseite auch Teil unserer Aufgabe?
+
+*A:* Nein, wir arbeiten da mit einer Agentur zusammen.
+Die liefern Ihnen dann HTML-Seiten, das Bildmaterial, … Erste vorzeigbare Fassungen gibt es schon.
+
+*F:* Muss die Site hochverfügbar sein?
+
+*A:* Ich weiß nicht genau, was das heißt.
+Klar ist es unangenehm, wenn die Intranet-Site einmal nicht verfügbar ist.
+Doch Spesen sind nicht unbedingt zeitkritisch: Die Bearbeitung lässt sich verschieben bis die Site wieder online ist.
+Was jedoch absolut inakzeptabel wäre: Wenn ein Genehmiger einen Vorgang durchsieht und kommentiert, die Site plötzlich weg ist und er anschließend im Workflow wieder bei Schritt 1 anfangen müsste.
+
+*F:* Was darf mit den Daten passieren, wenn BigSpender katastrophal ausfällt?
+
+*A:* Bei einem Ausfall kann das System – wie bereits erwähnt – für eine gewisse Zeit nicht verfügbar sein.
+Allerdings sollten wir die Daten angemessen sichern und wiederherstellen können.
+Ein Datenverlust der letzten 24h ist vermutlich zu verkraften.
+Allerdings müssen wir in der Lage sein, einmal eingegebene und bestätigte Daten wieder einem Vorgang zuordnen zu können.
+
+*F:* Wie funktioniert der Start und was erwarten Sie für die Zukunft von BigSpender?
+
+*A:* Wir wollen zunächst in drei sehr verschiedenen Ländern klein starten, um sicherzugehen, nicht mit einem „zu deutschen“ Blickwinkel zu starten.
+Dann nehmen wir weltweit nach und nach die anderen Länder hinzu.
+
+Sobald alles einmal läuft, sind wir aber nicht fertig!
+Gesetzliche Vorgaben ändern sich häufig, und wir müssen die Regeln im System ständig anpassen können.
+Auch kommt es vor, dass sich die Struktur unserer Organisation ändert.
+Oder wir kaufen andere Unternehmen hinzu, die wir dann ebenfalls integrieren müssen.
+BigSpender muss also flexibel sein und das alles mitmachen.
+
+*F:* Wann haben Sie vor, live zu gehen?
+
+*A:* In 6 Monaten.
+Ich hoffe, das ist nicht zu sportlich.
+Doch wie gesagt, erst mal nur in drei Ländern.
+An Aufwand stehen uns bis dahin 950 Personentage vom Entwicklungsteam zur Verfügung.
+
+*F:* Vielen Dank für das Gespräch!
+// end::DE[]
+
+// tag::EN[]
+=== Interview with the client – CFO Manfred Schneider
+
+As Manfred Schneider acts as the client, binding requirements on the system are explained in the following interview.
+
+*Question:* Mr. Schneider, what exactly is BigSpender?
+
+*Answer:* With BigSpender, we want to finally put an end to the large workload involved in processing expense claims.
+Employees should be able to simply submit their receipts as before.
+However, our accounting departments, which have previously been completely overwhelmed by this, should only need to scan in the receipts – everything else should be done for them by the system.
+
+Up to now, my people in accounting have had to carefully examine the expenses, look at the proportion of tax and the monetary benefit, take into account the non-refundable proportion of catering expenses, and then reimburse the correct amount.
+And all of that with tax regulations that are constantly changing – simply a nightmare! (makes a pained expression)
+
+In the future, most of that should be done by the system.
+The employees have their expenses refunded or are sent a query if something is missing or unclear.
+The customer receives an invoice that also includes the consultants’ expenses.
+Many things have previously gone wrong there, which has then caused further work for the accounting department when handling queries.
+We want to put an end to that now.
+
+*Q:* What about the data that isn’t on the scanned receipts but is still needed for the tax office?
+
+*A:* You mean travel time, destination, and the like.
+These should be entered when the receipt is scanned in, before the trip is allocated to a cost center.
+
+*Q:* Are you focusing on the German-speaking world with BigSpender?
+
+*A:* No, it needs to work worldwide!
+As you know, we have up to 1,000 employees at any one site and we are present in 13 countries, including in the Americas, Europe, the Middle East, and Asia.
+Our consultants, who return from projects in London, New York, and Singapore, have incurred expenses in various currencies.
+This needs to be booked and converted correctly.
+
+*Q:* What does a typical user want?
+What’s important to them?
+
+*A:* The *expense account squanderers* want to “just quickly” get rid of their receipts and think no more about them.
+And they shouldn’t do either, as their working time brings us direct turnover.
+An automatic decision can be made up to a certain amount, which is specified per expense account squanderer or per department.
+Supervisors definitely don’t want to be bothered with every single operation, but just make a decision about approval above a certain scale.
+The cut-off point for this naturally differs from department to department.
+If an *approver* now has a query for an expense account squanderer and the answer only comes back in a few days, they naturally don’t want to have to trudge through the whole history of the case, but just want to be shown quickly by the system what it’s all about.
+Managers reserve very little time and space in their heads for this, that’s important!
+
+The *auditors* are different.
+They are “bean counters” and really want to be able to trace every detail of an operation.
+And they need to.
+If the tax office has performed a company audit at one of our customers and then wants to compare the expenses with us, this must take place quickly and nevertheless precisely and transparently.
+At least here in Germany.
+Different customs sometimes apply in other countries – do you know what I mean?
+
+*Q:* I think so, but: compliance is also an issue there, isn’t it?
+
+*A:* Absolutely right.
+And yet: It’s sufficient if the BigSpender system manages the relevant rules that apply to expense claims and if it can be made country-specific where required.
+You don’t have to shout compliance from the rooftops, but you also mustn’t lose sight of the *auditors*.
+Our main addressees are nevertheless the *expense account squanderers* and *approvers*!
+
+*Q:* Are there external systems that need to be integrated?
+
+*A:* We drew up this system context together.
+Our *payroll system* needs to be integrated so that the employees get their expenses back.
+The *invoice system* also needs to be connected so that the expenses are added to our customers’ invoices.
+All of the employees are entered in our central user directory.
+As only one password may be required per person, it’s important that BigSpender contacts the *user directory* as soon as it’s a matter of logging a user in.
+And, last but not least, our *document archive system*.
+We use this for all of the documents that we want to keep electronically, i. e., also for expense receipts.
+
+*Q:* What about the user interfaces?
+
+*A:* The users interact with the system in three areas: The document scanner slides the receipts into a scanner.
+They only need a very simple user interface to specify who the receipts are from and which cost center they are for.
+The second interface should be available as intranet websites.
+The expense account squanderers can look on the intranet to see what the situation is in their expense account and respond to any queries from the approver that have been sent to them by e-mail.
+The approvers also work with this intranet web application.
+The third place is the e-mails themselves: In terms of their content, it has to be possible to save templates in the system with placeholders that are then filled in by BigSpender using the real data from the expense operations.
+
+*Q:* The thing with the e-mails isn’t very clear to me.
+How does that work exactly?
+
+*A:* BigSpender sends e-mails to those involved in the workflow.
+If for example an approver discovers that something isn’t right or is incomplete in the submitted expense receipts, they write down a couple of questions about it.
+BigSpender saves the questions and notifies the expense account squanderer by e-mail that there’s a query about their expenses.
+The e-mail contains a link that allows the expense account squanderer to access the respective operation in the system with one click.
+The expense account squanderer answers the questions directly in BigSpender and completes the response.
+In that moment, BigSpender sends another e-mail to the person who asked the question, i. e., the approver.
+It continues like this back and forth until everything has been cleared up and the approver approves the operation.
+
+*Q:* How does BigSpender know that it can decide about certain expenses itself and the approver doesn’t need to be involved at all?
+
+*A:* Our Business Administrator sets corresponding rules for this.
+They can set, for instance: “If expenses are incurred for project X that are less than Y euros in total at the end of the week, then approve immediately and don’t query.” Or vice versa: “If expenses are incurred that deviate from the weekly average of project Z by more than 20%, then trigger a question to the approver.” This way, our approvers are not bothered with every little detail and are nevertheless involved in good time.
+
+*Q:* Is designing the intranet website also part of our task?
+
+*A:* No, we’re working on this with an agency.
+They will then provide you with HTML pages, the image material, … The first presentable versions are already available.
+
+*Q:* Does the site need to be highly available?
+
+*A:* I don’t know exactly what that means.
+It’s obviously inconvenient if the intranet site is unavailable.
+But expenses are not necessarily time-critical: Their processing can be delayed until the site is back online.
+What, however, would be completely unacceptable is: If an approver reviews and comments on an operation, the site suddenly disappears, and they then have to start the workflow from square one again.
+
+*Q:* What may happen to the data if BigSpender ever suffers a catastrophic failure?
+
+*A:* During a failure, the system – as already mentioned – can be unavailable for a certain amount of time.
+However, we should be able to back up and restore the data in an appropriate manner.
+We can probably cope with a loss of data over the last 24 hours.
+But we need to be able to reallocate data to an operation if it has already been entered and confirmed.
+
+*Q:* How will the launch work and what do you expect for the future of BigSpender?
+
+*A:* We first want to start small in three very different countries to ensure that our initial perspective isn’t “too German”.
+Then we’ll gradually add other countries around the world.
+
+Even once everything is up and running, we’ll still not be finished!
+Legal requirements change frequently, and we need to be able to constantly adjust the rules in the system.
+It’s also possible for the structure of our organization to change.
+Or we could acquire other companies, which we would then need to integrate.
+Consequently, BigSpender needs to be flexible and be able to cope with all of that.
+
+*Q:* When do you plan to go live?
+
+*A:* In 6 months.
+I hope that’s not too ambitious.
+But, as I said, only in three countries at first.
+We have 950 person days of work available in the development team until then.
+
+*Q:* Thank you very much for the interview!
+// end::EN[]

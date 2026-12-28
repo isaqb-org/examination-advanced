@@ -1,0 +1,49 @@
+// tag::DE[]
+=== Mengengerüst
+
+[cols="1,1",options="header"]
+|===
+| {empty} | Erwartete Menge
+
+| Benutzer
+| 100-1000 pro Standort
+
+| Standorte
+| 25
+
+| Belege pro Vorgang
+| 5
+
+| Vorgänge pro Person und Woche
+| 80%: nur 1 Vorgang +
+20%: bis 5 Vorgänge
+
+| Speicherbedarf pro Vorgang
+| 1,5 Megabyte
+|===
+// end::DE[]
+
+// tag::EN[]
+=== Quantity structure
+
+[cols="1,1",options="header"]
+|===
+| {empty} | Expected quantity
+
+| Users
+| 100-1000 per location
+
+| Locations
+| 25
+
+| Receipts per operation
+| 5
+
+| Operations per person and week
+| 80%: only 1 operation +
+20%: up to 5 operations
+
+| Storage requirement per operation
+| 1.5 megabytes
+|===
+// end::EN[]

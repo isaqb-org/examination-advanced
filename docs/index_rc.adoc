@@ -1,0 +1,21 @@
+include::config/setup.adoc[]
+
+= image:isaqb-logo.png[width=150,role=theme-swap]Certified Professional for Software Architecture^(R)^ (CPSA)
+Advanced Level: examination (release candidate)
+:!toc:
+
+The documents of the link:https://www.isaqb.org[iSAQB] about the examination for the Advanced Level.
+They are maintained on https://github.com/isaqb-org/examination-advanced[GitHub] in English (EN) and German (DE).
+
+[cols="<,<,<",options="header"]
+|===
+| Document | English | German
+
+| Examination rules
+| link:examination-rules-en.html[HTML], link:examination-rules-en.pdf[PDF]
+| link:examination-rules-de.html[HTML], link:examination-rules-de.pdf[PDF]
+
+| Sample task "BigSpender" (information system)
+| link:sample-task-bigspender-en.html[HTML], link:sample-task-bigspender-en.pdf[PDF]
+| link:sample-task-bigspender-de.html[HTML], link:sample-task-bigspender-de.pdf[PDF]
+|===

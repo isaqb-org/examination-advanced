@@ -1,0 +1,11 @@
+// tag::DE[]
+== Abstract für die Aufgabe
+
+Entwerfen Sie ein System für den kompletten Prozess der elektronischen Spesenabrechnung – vom Einscannen und Archivieren der Belege, über die Genehmigung der Spesen inklusive Rückfragen bis zur Auszahlung der Spesen mit dem nächsten Gehalt, das auch Revisionsanforderungen erfüllt.
+// end::DE[]
+
+// tag::EN[]
+== Abstract for the task
+
+Design a system for the complete process of handling expense claims electronically – from scanning in and archiving the receipts to approving the expenses, including queries, and paying out the expenses with the next wage payment – which also fulfills auditing requirements.
+// end::EN[]

@@ -1,0 +1,259 @@
+// tag::DE[]
+== Teil 1 der Prüfung: Die Hausarbeit
+
+Im Rahmen der Hausarbeit muss die zu prüfende Person eine Ausarbeitung zu vorgegebenen Themenkomplexen erstellen.
+Die Ausarbeitung muss selbstständig erstellt werden.
+
+=== Ausgabe der Hausarbeit
+
+Nach Einreichung der Voraussetzungen zur Zertifizierung wird die Zertifizierungsstelle im Erfolgsfall eine Prüfungsaufgabe zustellen.
+
+=== Musteraufgabe
+
+Damit die zu prüfende Person weiß, was in etwa auf sie zukommt, findet sie hier eine link:https://public.isaqb.org/examination-advanced/sample-task-bigspender-de.pdf[Musteraufgabe].
+Dabei handelt es sich um eine Aufgabe, die aktuell nicht mehr in Verwendung ist – aber denselben Regeln und Kriterien unterliegt und unterlag wie die derzeit aktuellen Aufgaben.
+
+=== Anforderungen an die Ausarbeitung
+
+Die Zertifizierungsprüfung erfolgt durch die selbstständige Bearbeitung einer Architekturaufgabe.
+Die Aufgabe besteht darin, auf Basis einer vorhandenen Anforderungsbeschreibung ein fachlich und technisch angemessenes IT-System zu entwerfen und zu dokumentieren.
+
+Die schriftliche Ausarbeitung muss selbständig erstellt werden.
+Die für die Ausarbeitung herangezogene Literatur und Hilfsmittel müssen vollständig angegeben werden.
+
+Textpassagen, die unter Zuhilfenahme von generativen KI-Modellen generiert werden, sind als solche kenntlich zu machen.
+Wenn generative KI-Modelle eingesetzt werden, so ist die Kommunikation mit dem generativen KI-Modell vollständig zu archivieren und der Hausarbeit als Anlage beizufügen.
+
+Die vollständige oder teilweise Verarbeitung der Aufgabenstellung und der Gutachten mit einem generativen KI-Modell und die Weitergabe an Dritte sind untersagt.
+Das Nichtbefolgen dieser Anweisung stellt einen Verstoß gegen die Vertraulichkeitserklärung des iSAQB dar und kann zum Ausschluss aus dem Zertifizierungsprogramm führen.
+
+Ein Verstoß gegen diese Prüfungsordnung kann als Betrug gewertet werden und in Konsequenz zum Nichtbestehen der Prüfung führen.
+Je nach Schwere des Verstoßes kann dies zu einer mehrjährigen Sperre für eine weitere Prüfung führen.
+
+=== Bearbeitung der Aufgabe
+
+Die erfolgreiche Bearbeitung einer CPSA-A-Aufgabe erfordert in der Regel einen Aufwand von mindestens 40 Zeitstunden; je nach Aufgabenstellung und individuellem Kenntnisstand können jedoch auch 60 Stunden oder mehr notwendig sein.
+Die zu prüfende Person hat für die Bearbeitung ab Übergabe der Aufgabenstellung in der Regel drei Monate Zeit.
+
+=== Verständnisfragen
+
+Hat die zu prüfende Person Verständnisfragen zur Prüfungsaufgabe, kann sie diese per E-Mail an die Zertifizierungsstelle senden.
+Die Zertifizierungsstelle leitet die Fragen an die Prüfenden weiter, die diese innerhalb von 14 Tagen beantworten.
+Dies umfasst nicht die Beantwortung (unvermeidbarer) offener Punkte in der Prüfungsaufgabe.
+Diese sind von der zu prüfenden Person so zu behandeln, wie in der Prüfungsaufgabe beschrieben (in der Regel durch Treffen einer sinnvollen Annahme inklusive Begründung der Annahme).
+
+=== Anonymisierung und Vertraulichkeit der Inhalte
+
+Alle an der Prüfung beteiligten Personen und Institutionen sind angehalten, die Inhalte der Hausarbeit und der Aufgabenstellung vertraulich zu behandeln und nicht an unbeteiligte Dritte weiterzugeben.
+Die zu prüfende Person erhält über ihre Prüfung zwei getrennte oder ein gemeinsames Gutachten von den Prüfenden.
+Auch diese/s Gutachten sind durch die zu prüfende Person vertraulich zu behandeln und nicht an unbeteiligte Dritte weiterzugeben.
+Die letztendliche Verantwortung für die Inhalte der Hausarbeit und deren Weitergabe liegt aber allein bei der zu prüfenden Person.
+Sie hat bereits beim Erstellen der Hausarbeit darauf zu achten, keine Verschwiegenheitsverpflichtungen gegenüber ihren Arbeitgebenden, Dienstbehörden oder Auftraggebenden zu verletzen.
+Seitens des iSAQB e. V. sowie weiteren an der Prüfung beteiligten Personen und Institutionen wird keinerlei Haftung für jedwede Schäden oder Forderungen übernommen, die aus einer Verletzung einer Verschwiegenheitsverpflichtung entstehen.
+Sollte die zu prüfende Person unsicher sein, ob sie durch die Inhalte der Hausarbeit ihre jeweiligen Verschwiegenheitsverpflichtungen verletzt, so sollte sie sich vor der Einreichung der Hausarbeit an ihren Arbeitgebenden, Dienstbehörden oder Auftraggebende wenden.
+Die Zertifizierungsstellen geben die Hausarbeiten anonymisiert an die Prüfenden weiter.
+
+=== Kontaktdaten
+
+Die zu prüfende Person ist verpflichtet, ein Deckblatt zu ihrer Hausarbeit als separates PDF-Dokument einzureichen, mit ihren Kontaktdaten versehen.
+Hierzu gehört die Postanschrift, eine E-Mail-Adresse und, wenn möglich, eine Telefonnummer, unter der sie zu den von ihnen anzugebenden Zeiten zu erreichen ist.
+
+=== Bearbeitungszeit und Abgabetermin
+
+Die Hausarbeit muss innerhalb von drei Monaten nach Erhalt der Aufgabenstellung bearbeitet und an die Zertifizierungsstelle zurückgesendet werden.
+Die Zertifizierungsstelle teilt der zu prüfenden Person zusammen mit der Zustellung der Hausarbeit den Abgabetermin mit, eine frühere Abgabe ist möglich.
+Wird die Hausarbeit nicht fristgerecht zurückgesandt, so gilt dieser Prüfungsteil als nicht bestanden.
+Neben der Einhaltung der Frist von drei Monaten ist in diesem Zusammenhang auch die Gesamtfrist für die Prüfung von 12 Monaten zu berücksichtigen.
+Wenn diese überschritten wird, so gilt die gesamte Prüfung als nicht bestanden — unabhängig davon, ob die Dreimonatsfrist eingehalten wurde oder nicht.
+
+=== Form der Abgabe der Hausarbeit
+
+Die Hausarbeit ist elektronisch in Form eines PDF-Dokuments bei der Zertifizierungsstelle einzureichen.
+Das PDF-Dokument der Hausarbeit muss maschinenlesbar und unverschlüsselt sein, da es einer elektronischen Plagiatsprüfung unterzogen wird.
+Ist das PDF-Dokument der Hausarbeit ganz oder teilweise unlesbar, so gilt dieser Prüfungsteil als nicht bestanden.
+Zusätzlich zu der Hausarbeit muss das Deckblatt mit der Erklärung über die selbstständige Bearbeitung der Hausarbeit mit Unterschrift als separates PDF-Dokument eingereicht werden.
+
+Das PDF-Dokument der Hausarbeit muss folgende formalen Kriterien erfüllen:
+
+. Schrift: 11pt
+. Rand: 2,5cm
+. Einfacher Zeilenabstand
+. Angabe von Seitenzahlen
+. Mindestens Verzeichnisse für Inhalt und Quellen
+. Nummerierte Überschriften
+. Nummerierte und beschriftete Abbildungen
+. Nummerierte und beschriftete Tabellen
+. Navigierbares Inhaltsverzeichnis
+. Legenden oder Notationsangaben zu den Abbildungen
+. Durchsuchbarkeit gewährleistet (kein Passwortschutz, Kopierschutz etc.)
+. Grafiken und insbesondere Texte innerhalb der Grafiken sind auch ohne Zoom lesbar
+. Angabe persönlicher Daten ausschließlich im Prüfungsblatt, innerhalb der Hausarbeit lediglich die Prüfungsnummer
+. 30 bis 40 Seiten inhaltliche Ausarbeitung, zzgl. maximal insgesamt 10 weiterer Seiten (Titelseite, Verzeichnisse, Referenzen, Glossar)
+. Die Struktur der Hausarbeit orientiert sich klar an den Teilaufgaben der Aufgabenstellung.
+Eine Architekturdokumentation nach arc42 oder ähnlichen Vorlagen wird explizit abgelehnt.
+. Im Fall einer Nachbesserung sind die geänderten Bereiche klar gekennzeichnet.
+
+=== Verlängerung der Bearbeitungszeit der Hausarbeit auf Antrag unter besonderen Umständen
+
+Aufgrund besonderer Umstände kann in begründeten Einzelfällen der Bearbeitungszeitraum der Hausarbeit einmalig um bis zu drei Monate verlängert werden.
+
+* Der Antrag muss innerhalb der vorgegebenen Bearbeitungszeit schriftlich bei der Zertifizierungsstelle eingereicht und entsprechend begründet werden.
+Die Zertifizierungsstelle hat das Recht, die Angaben zu überprüfen.
+Bei nachweisbar falschen Angaben wird die zu prüfende Person von der Prüfung ausgeschlossen beziehungsweise ein vergebenes Zertifikat aberkannt.
+* Für den Fall, dass durch die Verlängerung die Frist von 12 Monaten für die gesamte Prüfung (siehe Abschnitt Bearbeitungszeit und Abgabetermin) überschritten wird, so verlängert sich die Gesamtfrist bis zu dem Zeitpunkt, zu dem die Verlängerungsfrist abläuft.
+
+=== Beurteilung der Hausarbeit
+
+Die Zertifizierungsstelle sendet die von der zu prüfenden Person erstellte schriftliche Ausarbeitung zur Beurteilung an zwei vom iSAQB benannte Prüfende.
+Die Prüfenden nehmen innerhalb von maximal vier Wochen die Korrektur vor.
+Während dieses Zeitraumes haben die Prüfenden die Möglichkeit, die zu prüfende Person über die Zertifizierungsstelle zu kontaktieren und Rückfragen zu stellen.
+Die Begutachtung der Hausarbeit entscheidet darüber, ob die zu prüfende Person zur mündlichen Prüfung zugelassen wird.
+Sind sich beide Prüfende nicht einig (laut der einen Bewertung zur Prüfung zugelassen, laut der anderen nicht), wird die Zertifizierungsstelle eine dritte Prüferin bzw. einen dritten Prüfer hinzuziehen, der/die unabhängig von den Erstprüfenden ein drittes, entscheidendes Gutachten anfertigt.
+Die zu prüfende Person ist verpflichtet, die Rückfragen der Prüfenden zu beantworten.
+Bei Verweigerung der Antwort oder einer nicht fristgerechten Antwort (im Fall einer schriftlichen Kontaktierung wird eine Frist zur Rückmeldung gesetzt) der zu prüfenden Person gilt dieser Teil der Prüfung als nicht bestanden.
+Die zu prüfende Person erhält grundsätzlich die durch sie vertraulich zu behandelnden Gutachten der Prüfenden zur Information, unabhängig davon, ob sie bestanden hat oder nicht.
+
+=== Wiederholung der Hausarbeit
+
+Falls die Prüfenden gravierende Mängel an der Lösung feststellen, besteht die Möglichkeit der einmaligen Nachbesserung innerhalb von zwei Monaten ab dem Datum der Mitteilung über das Nichtbestehen an die zu prüfende Person.
+In diesem Fall wird die Zertifizierungsstelle für die Nachprüfung eine Gebühr berechnen.
+
+=== Einspruch
+
+Die zu prüfende Person kann innerhalb von vier Wochen Einspruch gegen die Bewertung erheben.
+Der Einspruch muss schriftlich begründet werden.
+Für das Einspruchsverfahren werden zwei neue Prüfer:innen ausgelost, denen die Dokumentation des gesamten Prüfungsverlaufs zur Verfügung gestellt wird.
+Die Prüfer:innen des Einspruchs bestätigen die Bewertung oder sprechen eine neue Bewertung aus.
+Das Ergebnis des Einspruchsverfahrens ist nicht mehr anfechtbar.
+Das Einspruchsverfahren ist kostenpflichtig.
+Die Gebühr in Höhe von 1500,00 Euro zzgl. MwSt. zahlt die zu prüfende Person.
+// end::DE[]
+
+// tag::EN[]
+== Part 1 of the examination: The assignment (paper)
+
+As part of the assignment, the examinee must prepare a paper on predefined topics and issues.
+The paper must be prepared independently.
+
+=== Delivery of the assignment
+
+Upon submission of evidence of positive certification requirements, the certification body will issue an examination task.
+
+=== Sample Task
+
+To learn what to expect, the examinee can find a link:https://public.isaqb.org/examination-advanced/sample-task-bigspender-en.pdf[sample task] here.
+This is a task that is currently no longer in use – but is and was subject to the same rules and criteria as the current tasks.
+
+=== Development requirements
+
+The certification exam is carried out by independently working on an architecture task.
+The task is to design and document a professionally and technically appropriate IT system based on an existing requirements description.
+
+The paper must be written independently.
+The literature and aids used for the assignment must be listed in full.
+Text passages generated with the aid of generative AI models must be identified as such.
+If generative AI models are used, all communication with the generative AI model must be archived and attached to the assignment as an annex.
+It is prohibited to process the examination task or the reports, in whole or in part, using a generative AI model or to disclose them to third parties.
+Failure to comply with this instruction constitutes a breach of the iSAQB non-disclosure agreement and may result in exclusion from the certification program.
+
+A violation of these examination regulations may be considered cheating and may result in failure of the examination.
+Depending on the severity of the offense, this can lead to a ban from taking another exam for several years.
+
+=== Completing the task
+
+Completing a CPSA-A task usually requires at least 40 hours; however, depending on the task and the examinee's level of knowledge, 60 hours or more may be necessary.
+The examinee typically has three months to complete the task from the date on which it is issued.
+
+=== Comprehension questions
+
+If the examinee has comprehension questions about the examination task, they can send them via e-mail to the certification body.
+The certification body forwards the questions to the examiners, who will answer them within 14 days.
+This does not include clarifying unavoidable open issues in the examination task.
+The examinee must handle these as described in the examination task (usually by making a reasonable assumption and providing justification for it).
+
+=== Anonymization and confidentiality of content
+
+All individuals and institutions involved in the examination are required to treat the content of the assignment and the examination task confidentially and to refrain from passing it on to third parties.
+The examinee, however, has final responsibility for the content of the assignment and its transfer.
+From the moment they start preparing the assignment, they must ensure they do not breach any non-disclosure agreements with their employer, line manager, or client.
+The examinee receives two separate reports (expert opinions) or one joint report on their examination from the examiners.
+These reports must also be treated confidentially by the examinee and must not be passed on to uninvolved third parties.
+Neither the iSAQB e. V. nor any individuals or institutions involved in the examination shall assume any liability for any damages or claims that may result from a non-disclosure agreement breach.
+Should the examinee be unsure whether they may be in breach of any applicable non-disclosure agreements based on the content of their assignment, they should contact their employer, line manager, or client before submitting their assignment.
+The certification bodies pass the assignments on to the examiners anonymously.
+
+=== Contact details
+
+The examinee is required to submit a cover page with their contact details as a separate PDF.
+This includes a postal address, an e-mail address, and, if possible, a telephone number at which they can be reached at the times they specify.
+
+=== Completion time and submission deadline
+
+The assignment must be completed and returned to the certification body within three months of receipt of the task.
+When issuing the assignment, the certification body will inform the examinee of the submission deadline; earlier submission is permitted.
+If the assignment is not returned by the deadline, this part of the examination shall be deemed failed.
+Apart from the maximum time allowed of three months, the total time allowed for completing all examinations, twelve months, must also be considered.
+If these twelve months are exceeded, the entire examination shall be deemed failed — regardless of whether the three-month deadline has been adhered to or not.
+
+=== Form of assignment submission
+
+The assignment must be submitted to the certification body in electronic form as a PDF file.
+The PDF document of the assignment must be machine-readable and unencrypted, as it will be subjected to an electronic plagiarism check.
+If the PDF document of the assignment is completely or partially illegible, the exam part is considered failed.
+In addition to the assignment, the cover sheet containing a declaration on independent completion of the assignment must be signed and submitted as a separate PDF file.
+
+The PDF document of the assignment must meet the following formal criteria:
+
+. Font: 11pt
+. Margin: 2,5cm
+. Single line spacing
+. Indication of page numbers
+. At least a table of contents and a list of references
+. Numbered headings
+. Numbered and labeled figures
+. Numbered and labeled tables
+. A navigable table of contents
+. Legends or notations regarding figures
+. Guaranteed searchability (no password protection, copy protection, etc.)
+. Graphics and especially texts within the graphics are readable without zooming
+. Personal data are to be indicated in the examination sheet only; in the assignment (paper), merely the examination number
+. 30 to 40 pages of content, plus a maximum of 10 additional pages (title page, indexes, references, glossary)
+. The structure of the assignment must clearly follow the subtasks of the examination task.
+Architecture documentation according to arc42 or similar templates is explicitly rejected.
+. In the event of revision, the modified sections must be clearly marked.
+
+=== Extension of the assignment completion time upon request in exceptional circumstances
+
+In exceptional circumstances, where this can be justified on an individual basis, the completion time for the assignment may be extended once for up to 3 months.
+
+* This request must be submitted in writing to the certification body within the predefined completion time and justified accordingly.
+The certification body shall be entitled to verify this information.
+If it is shown that the examinee has made false declarations, they will be excluded from the examination, and any certificate that has already been issued will become void.
+* In case the maximum time allowed for the entire examination of twelve months (see section “Completion time and submission deadline”) is exceeded because of such an extension, the maximum total time allowed shall also be extended to the time the extension expires.
+
+=== Assessment of the assignment
+
+The certification body sends the written assignment prepared by the examinee to two examiners appointed by the iSAQB for assessment.
+The examiners assess the assignment within a maximum of four weeks.
+During this period, they may contact the examinee through the certification body to ask further questions.
+The assignment assessment determines whether the examinee is admitted to the oral examination.
+If the two examiners disagree (according to one assessment, the examinee is admitted to the oral examination; according to the other, they are not), the certification body will call in a third examiner, who will prepare a third, decisive assessment report independently of the first two examiners.
+The examinee is obliged to answer the examiners' questions.
+If the examinee refuses to reply or fails to meet the deadline for a reply (when they are contacted in writing, a deadline for responding will be indicated), this part of the examination shall be deemed failed.
+The examinee always receives the examiners' reports, which must be treated as confidential, regardless of whether they have passed or failed.
+
+=== Repeat assignment
+
+If the examiners determine that the solution contains severe errors, there will be a one-off possibility to improve the assignment within two months from the date the examinee receives the information about the failed exam.
+In this case, the certification body will charge a fee for the repeat examination.
+
+=== Objection
+
+The examinee may object to the assessment within four weeks.
+The objection must be justified in writing.
+For the objection procedure, two new examiners are drawn by lot and provided with documentation of the entire examination process.
+The objection examiners confirm the assessment or issue a new evaluation.
+The result of the objection procedure cannot be contested.
+The objection procedure is subject to a fee.
+The fee of EUR 1500.00 plus VAT is to be paid by the examinee.
+// end::EN[]

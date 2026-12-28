@@ -1,0 +1,11 @@
+include::setup.adoc[]
+
+ifeval::["{language}" == "DE"]
+:curriculum-header-title: Prüfungsregeln iSAQB® CPSA® Advanced Level
+:hyphens: de
+endif::[]
+
+ifeval::["{language}" == "EN"]
+:curriculum-header-title: Examination Rules iSAQB® CPSA® Advanced Level
+:hyphens: en_US
+endif::[]

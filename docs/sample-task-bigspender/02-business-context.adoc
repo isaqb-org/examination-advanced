@@ -1,0 +1,47 @@
+// tag::DE[]
+=== Fachlicher Kontext
+
+Das folgende Diagramm zeigt aus fachlicher Sicht, mit wem das zukünftige BigSpender-System (dargestellt in der Mitte) interagieren soll:
+
+image::bigspender-context-de.png[Kontextdiagramm von BigSpender,pdfwidth=100%]
+
+Kurze Beschreibungen zu den Akteuren (Benutzern, Fremdsystemen):
+
+* Spesenritter: hat Belege für die gemachten Spesen.
+Er möchte sie erstattet bekommen und ab und zu Einblick in sein Spesenkonto haben
+* Beleg-Scanner: Benutzer, der die Belege einscannt, ablegt und den Kunden oder Projekten im System zuordnet
+* Genehmiger: in der Regel ein Vorgesetzter.
+Er schaut sich die Spesen an, genehmigt sie oder stellt Rückfragen an die Spesenritter.
+* Fachlicher Admin: Mitarbeiter, der dafür verantwortlich ist, dass das System die meisten Spesen-Entscheidungen autonom und richtig treffen kann.
+Er hinterlegt dafür Regeln im System.
+* Revisor: Mitarbeiter, der einzelne Spesenabrechnungen nachvollzieht, zum Beispiel für eine Betriebsprüfung durch das Finanzamt, aber auch aus internem Anlass.
+* Postkorb: ein physischer Container für die Tüten mit den Spesen-Belegen
+* Gehaltsabrechnung: Fremdsystem, SAP-basiert, rechnet die Gehälter der Mitarbeiter ab und zahlt auch die Spesen mit aus
+* User Directory: Fremdsystem, hält die Benutzerdaten (Name, Abteilungszugehörigkeit, Rolle in der Abteilung, usw.)
+* Dokumentenarchiv: Fremdsystem, das Dokumente (also auch Spesenbelege) elektronisch ablegt und wiederfindet
+* Rechnungen: Fremdsystem, SAP-basiert, das Rechnungen für die Kunden der Big AG erstellt
+// end::DE[]
+
+// tag::EN[]
+=== Business context
+
+The following diagram shows from a business viewpoint with whom the future BigSpender system (shown in the middle) should interact:
+
+image::bigspender-context-en.png[Context diagram of BigSpender,pdfwidth=100%]
+
+Brief description of the actors (users, external systems):
+
+* Expense account squanderer: has receipts for the incurred expenses.
+They would like to have the expenses reimbursed and take a look at their expense account now and then.
+* Receipt scanner: user who scans in and files the receipts and allocates them to the customers or projects in the system.
+* Approver: usually a supervisor.
+They take a look at the expenses, approve them, or send queries to the expense account squanderer.
+* Business Admin: employee who is responsible for ensuring that the system can make the majority of expense decisions autonomously and correctly.
+They set rules for this in the system.
+* Auditor: employee who traces individual expense claims, for example for a company audit by the tax office, but also for internal reasons.
+* In-tray: a physical container for the envelopes with the expense receipts.
+* Payroll: external system, SAP-based, settles the wages of the employees and also pays out the expenses.
+* User directory: external system, contains the user data (name, department affiliation, role in the department, etc.).
+* Document archive: external system that electronically stores and retrieves documents (i. e., also expense receipts).
+* Invoices: external system, SAP-based, which creates invoices for the customers of BIG PLC.
+// end::EN[]

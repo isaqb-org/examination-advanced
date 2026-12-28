@@ -1,0 +1,19 @@
+// tag::DE[]
+== Ihre Aufgabe
+
+Im Rahmen dieser Aufgabe entwerfen Sie auf Basis der vorgelegten Informationen eine Architektur für BigSpender.
+Ihre Entscheidungen halten Sie dabei nachvollziehbar an den passenden Stellen in den Teilaufgaben fest.
+Sie haben die Freiheit, Annahmen zu treffen, die im Einklang mit der Aufgabenstellung stehen und Ihnen helfen, offene Punkte auch ohne Rückmeldung durch Stakeholder zu klären.
+Ihre Annahmen halten Sie genauso fest, wie Ihre Entscheidungen.
+Stellen Sie dabei sicher, dass diese sich nicht untereinander, und auch nicht der Aufgabenstellung widersprechen!
+// end::DE[]
+
+// tag::EN[]
+== Your task
+
+As part of this task, you design an architecture for BigSpender on the basis of the presented information.
+You record your decisions clearly in the appropriate areas in the subtasks.
+You have the freedom to make assumptions that are in line with the task definition and help you clarify open issues, even without feedback from stakeholders.
+You record your assumptions in the same way as your decisions.
+In doing so, ensure that these do not conflict with each other or with the task definition!
+// end::EN[]

@@ -1,0 +1,85 @@
+// tag::DE[]
+== Anmeldung zur Prüfung
+
+Die zu prüfende Person meldet sich schriftlich bei einer vom iSAQB lizenzierten Zertifizierungsstelle zur Prüfung an.
+Bei der Anmeldung übergibt die zu prüfende Person folgende Informationen und Bescheinigungen:
+
+* Kontaktdaten (Name, Adresse, Telefonnummer und E-Mail-Adresse)
+* Projektnachweise
+* CPSA-F-Zertifikat
+* Teilnahmebestätigungen für akkreditierte Schulungen (mit CPs)
+* Geheimhaltungsvereinbarung
+* Systemart der Prüfungsaufgabe (z. B. Informationssystem, Websystem, Embedded System).
+* Gewünschter Prüfungszeitraum
+
+Die Zertifizierungsstelle überprüft die Vollständigkeit der Anmeldung und fordert ggf. fehlende Angaben nach.
+
+=== Bestellung der Prüfenden, Finden des Prüfungszeitraums
+
+Das iSAQB stellt den Zertifizierungsstellen eine Liste der Prüfenden zur Verfügung.
+Zu allen Prüfenden enthält die Liste auch die Systemarten, für welche die Prüfenden jeweils zur Verfügung stehen.
+Die Zertifizierungsstelle klärt, ob im von der zu prüfenden Person gewünschten Prüfungszeitraum zwei geeignete Prüfende zur Verfügung stehen.
+Falls nicht, vereinbart die Zertifizierungsstelle einen anderen Prüfungszeitraum mit der zu prüfenden Person.
+Die Zertifizierungsstelle bestätigt der zu prüfenden Person den Prüfungszeitraum.
+Die zu prüfende Person kann später notfalls eine Verschiebung des Prüfungszeitraums beantragen, falls außergewöhnliche Umstände eintreten, die sie an der Absolvierung der Prüfung im geplanten Zeitraum hindern.
+Die Zertifizierungsstelle vereinbart dann mit der zu prüfenden Person und den Prüfenden einen neuen Prüfungszeitraum.
+Die zu prüfende Person darf die Prüfung nur einmal verschieben.
+
+=== Gebührenzahlung
+
+Wenn alle Voraussetzungen für die Prüfungsanmeldung erfüllt sind, stellt die Zertifizierungsstelle die Rechnung für die Prüfungsgebühr an die zu prüfende Person.
+Weitere Schritte erfolgen erst, nachdem die zu prüfende Person die Prüfungsgebühr an die Zertifizierungsstelle entrichtet hat.
+Die Zertifizierungsstelle bezahlt von der Prüfungsgebühr einen Anteil an das iSAQB und später das Honorar für die Prüfenden.
+
+=== Versand der Prüfungsaufgabe
+
+Die Zertifizierungsstelle wählt zwei Aufgaben aus zwei verschiedenen Systemarten für die zu prüfende Person aus, nachdem sie zuvor pro Aufgabe eine Geheimhaltungsvereinbarung unterzeichnet hat, und sendet die Aufgaben je nach Präferenz der zu prüfenden Person
+
+* als personalisiertes Schreiben per Einschreiben an die zu prüfende Person oder
+* per E-Mail als personalisiertes, geschütztes PDF-Dokument an die zu prüfende Person.
+
+Nach Zusendung der Aufgaben hat die zu prüfende Person drei Tage Zeit, um sich zu entscheiden, welche der beiden Aufgaben sie für die Prüfung bearbeiten möchten und um diese Entscheidung der Zertifizierungsstelle mitzuteilen.
+// end::DE[]
+
+// tag::EN[]
+== Examination registration
+
+The examinee must register for the examination in writing with a recognized certification body.
+The examinee must submit the following information and certificates during registration:
+
+* Contact details (name, address, telephone number, e-mail address)
+* Evidence of projects
+* CPSA-F certificate
+* Certificates of attendance at accredited training (including CPs)
+* Non-disclosure agreement
+* The type of the system to be used in the examination task (e.g., information system, web system, or embedded system)
+* Desired examination period
+
+The certification body checks the completeness of the registration and requests any missing information.
+
+=== Examiner appointment & examination period determination
+
+The iSAQB will provide the certifying bodies with a list of examiners.
+The list will also indicate the system types for which each examiner can be used.
+The certification body will then verify whether two appropriate examiners are available during the examination period desired by the examinee.
+If they are not, the certification body will agree on a different examination period with the examinee.
+The certification body will confirm the chosen examination period for the examinee.
+At a later stage, the examinee will be able to apply for a postponement of the examination period if exceptional circumstances prevent them from completing the examination within the proposed period.
+The certification body will then agree on a new examination period with the examinee and the examiners.
+The examinee may postpone the examination only once.
+
+=== Payment of fees
+
+Once all requirements for examination registration have been met, the certification body will issue the examinee with an invoice for the examination fee.
+No further steps will be taken until the examinee has paid the examination fee to the certification body.
+Part of this payment will then be used by the certification body to pay a fee to the iSAQB, and another part for the examiner’s remuneration.
+
+=== Delivery of the examination task
+
+The certification body selects two tasks from two different system types for the examinee, who has previously signed a non-disclosure agreement for each task, and sends the tasks according to the examinee's preference, as
+
+* a personalized letter containing the task to the examinee by recorded delivery or
+* an e-mail containing the task as a personalized, protected PDF document to the examinee.
+
+After receiving the tasks, the examinee has three days to decide which of the two tasks they would like to work on for the examination and to inform the certification body of their decision.
+// end::EN[]

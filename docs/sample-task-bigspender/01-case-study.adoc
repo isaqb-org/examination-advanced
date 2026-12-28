@@ -1,0 +1,87 @@
+// tag::DE[]
+== Fallbeispiel BigSpender
+
+=== Überblick
+
+==== Die Rückkehr des Spesenritters
+
+Stefan R. (Vertriebsmitarbeiter bei der Big AG) kehrt freitags an den Arbeitsplatz zurück, nachdem er eine anstrengende Woche auf Reisen verbracht hat.
+Er hat Kunden besucht, denen er die neuen Produkte seiner Firma vorgestellt hat.
+Natürlich ist er auch wieder mit ihnen essen gegangen (inzwischen macht Stefan sich Sorgen um seine Figur, doch das gehört nicht hierher).
+
+Stefans Kollegen nennen ihn den „Spesenritter“, denn er gibt auf Reisen viel aus.
+Sein Chef sagt nichts dazu, denn Stefan ist als Vertriebler einfach unschlagbar.
+Manchmal fragt sich Stefans Chef jedoch schon, ob man unterwegs wirklich so viel Geld ausgeben muss.
+
+Die Belege für Flugtickets, Hotelübernachtungen, Taxifahrten und die Spesen für das Essen mit seinen Kunden tütet Stefan in einen Umschlag ein, beschriftet ihn groß mit dem Wort „Spesen“ und wirft ihn in den Postkorb.
+Er möchte sich nicht weiter darum kümmern.
+
+==== Die Beraterin
+
+Daniela S. und ihre Kollegen sind als Consultants in Projekten unterwegs, in denen sie die Systeme der Big AG beim Kunden einführen.
+Der Kunde zahlt für Danielas Einsätze.
+Die Spesen, die Daniela unterwegs macht, werden dem Kunden 1:1 weiterberechnet.
+Es ist wichtig, dass die Rechnung stimmt, denn Danielas Kunden sind kritisch.
+
+Auch Daniela hält sich an das Freitags-Ritual: Belege sammeln, eintüten, Projektname draufschreiben, in den Postkorb werfen.
+Sie ist im Sinne dieser Aufgabe auch eine „Spesenritterin“, auch wenn ihre Kollegen sie nicht so nennen.
+
+==== Was ist BigSpender?
+
+BigSpender ist ein Abrechnungssystem für Spesen.
+Für die Big AG ist der Aufwand für die Bearbeitung der Spesenbelege einfach zu groß geworden, und so beauftragt Big ihre IT-Abteilung damit, ein neues System für die elektronische Spesenabrechnung zu erstellen.
+Es soll den kompletten Prozess vom Einscannen und Archivieren der Belege, über die Genehmigung der Spesen inklusive Rückfragen bis zur Auszahlung der Spesen mit dem nächsten Gehalt abdecken.
+Die Kunden der Big AG sollen korrekte Rechnungen inkl. Spesen bekommen.
+Revisoren müssen bei einer Betriebsprüfung der Big AG durch das Finanzamt für jeden Einzelfall nachweisen können, was mit den Spesen passiert ist.
+
+==== Die Aufgabe
+
+BigSpender ist eine Idee, sie existiert im Moment nur in den Köpfen.
+CFO Manfred Schneider plant, das System nächstes Jahr in Betrieb zu nehmen.
+Auf den folgenden Seiten finden Sie einige Informationen zum Umfeld und zu den Anforderungen.
+Ihre eigentliche Aufgabe – einen Lösungsentwurf für BigSpender – finden Sie im Anschluss.
+// end::DE[]
+
+// tag::EN[]
+== Case study BigSpender
+
+=== Overview
+
+==== The return of the “expense account squanderer”
+
+Stefan R. (sales representative at BIG PLC) returns to his place of work on Fridays after spending a stressful week traveling.
+He has visited customers and presented his company’s new products to them.
+He naturally also dined with them (Stefan’s now worried he’s put on weight, but that’s a separate issue).
+
+Stefan’s colleagues call him an “expense account squanderer” as he spends a lot during business trips.
+His boss doesn’t comment, because Stefan’s simply unbeatable as a salesman.
+However, sometimes Stefan’s boss does ask whether he really needs to spend so much money on the road.
+
+Stefan slips the receipts for airline tickets, hotels, taxi rides, and the expenses for dining with his customers into an envelope, marks it with the word “expenses” in large letters, and throws it into the in-tray.
+He doesn’t want anything more to do with it.
+
+==== The consultant
+
+Daniela S. and her colleagues work as consultants on projects where they install BIG PLC’s systems for customers.
+The customer pays for Daniela’s involvement.
+The expenses that Daniela incurs on the road are charged to the customer 1:1.
+It’s important that the invoice is correct as Daniela’s customers are skeptical.
+
+Daniela, too, observes the Friday ritual: Collect receipts, slip them into an envelope, write the project name on the front, throw them into the in-tray.
+In terms of this task, she is also an “expense account squanderer”, even if her colleagues don’t call her that.
+
+==== What is BigSpender?
+
+BigSpender is an accounting system for expenses.
+For BIG PLC, the workload involved in processing the expense receipts has simply become too big, so Big commissions its IT department with creating a new system to handle expense claims electronically.
+It should cover the complete process from scanning in and archiving the receipts to approving the expenses, including queries, and paying out the expenses with the next wage payment.
+The customers of BIG PLC should receive correct invoices that include the expenses.
+Auditors must be able to verify what happened with the expenses in each individual case in the event of a company audit of BIG PLC by the tax office.
+
+==== The task
+
+BigSpender is an idea, it currently only exists in people’s minds.
+CFO Manfred Schneider is planning to put the system into operation next year.
+On the following pages, you will find information about the environment and the requirements.
+Your actual task – a solution design for BigSpender – can be found following that.
+// end::EN[]

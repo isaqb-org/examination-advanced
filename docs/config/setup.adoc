@@ -1,0 +1,30 @@
+:doctype: book
+:icons: font
+:sectnumlevels: 2
+:imagesdir: images
+:!chapter-signifier:
+
+ifdef::prepress[]
+:media: prepress
+endif::[]
+
+// ":language:" denotes the language or the target document.
+// currently only DE and EN are supported
+:language: DE
+
+// ":include_configuration:" always consists of the language, optionally
+// additional markers might be configured here!
+:include_configuration: tags=**;{language};!*
+
+
+// title definitions for proper formatting in PDF and HTML – DO NOT TOUCH
+ifdef::backend-pdf[]
+:title-break: :{sp}
+:toc: macro
+:toc-placement: macro
+endif::[]
+ifndef::backend-pdf[]
+:title-break: pass:q[<br>]
+:toc: left
+endif::[]
+

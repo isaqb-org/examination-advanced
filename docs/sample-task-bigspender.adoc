@@ -1,0 +1,59 @@
+// The attributes set in this file are needed by all others: include it first.
+include::config/setup_sample-task-bigspender.adoc[]
+
+ifeval::["{language}" == "DE"]
+= BigSpender{title-break}**Aufgabe für die CPSA-Advanced Abschlussaufgabe (Informationssystem)**
+:toc-title: Inhaltsverzeichnis
+endif::[]
+ifeval::["{language}" == "EN"]
+= BigSpender{title-break}**Task for the CPSA-Advanced Final Task (Information System)**
+endif::[]
+include::config/i18n-definitions.adoc[tags={language}]
+
+<<<
+ifeval::["{language}" == "DE"]
+28.12.2026
+endif::[]
+ifeval::["{language}" == "EN"]
+December 28, 2026
+endif::[]
+
+:sectnums!:
+toc::[]
+
+<<<
+include::sample-task-bigspender/00-abstract.adoc[{include_configuration}]
+
+include::sample-task-bigspender/01-case-study.adoc[{include_configuration}]
+
+include::sample-task-bigspender/02-business-context.adoc[{include_configuration}]
+
+include::sample-task-bigspender/03-class-model.adoc[{include_configuration}]
+
+include::sample-task-bigspender/04-stakeholders.adoc[{include_configuration}]
+
+include::sample-task-bigspender/05-interview.adoc[{include_configuration}]
+
+include::sample-task-bigspender/06-user-stories.adoc[{include_configuration}]
+
+include::sample-task-bigspender/07-availability.adoc[{include_configuration}]
+
+include::sample-task-bigspender/08-technical-constraints.adoc[{include_configuration}]
+
+include::sample-task-bigspender/09-quantities.adoc[{include_configuration}]
+
+include::sample-task-bigspender/10-your-task.adoc[{include_configuration}]
+
+include::sample-task-bigspender/11-subtask-1-quality-requirements.adoc[{include_configuration}]
+
+include::sample-task-bigspender/12-subtask-2-solution-strategy.adoc[{include_configuration}]
+
+include::sample-task-bigspender/13-subtask-3-technical-context.adoc[{include_configuration}]
+
+include::sample-task-bigspender/14-subtask-4-business-structuring.adoc[{include_configuration}]
+
+include::sample-task-bigspender/15-subtask-5-technology-decisions.adoc[{include_configuration}]
+
+include::sample-task-bigspender/16-subtask-6-evaluation.adoc[{include_configuration}]
+
+include::sample-task-bigspender/17-notes.adoc[{include_configuration}]

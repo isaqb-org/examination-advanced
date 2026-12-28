@@ -1,0 +1,64 @@
+// tag::DE[]
+== Prüfungsvoraussetzungen
+
+Zur Zertifizierung muss die zu prüfende Person der Zertifizierungsstelle schriftlich folgende Voraussetzungen nachweisen:
+
+[cols="2,3",options="header"]
+|===
+| Voraussetzung | Nachweis durch
+
+| Certified Professional for Software Architecture, Foundation Level
+| Zertifikat des iSAQB
+
+| Mindestens drei Jahre Vollzeit-Berufserfahrung in der IT-Branche, dabei Mitarbeit an Entwurf und Entwicklung von mindestens zwei unterschiedlichen IT-Systemen.
+| Tabellarische Kurzbeschreibung der Tätigkeiten sowie der betroffenen IT-Systeme. Dabei stichwortartige Angabe wesentlicher Merkmale (System-, Projektumfang, Branche, Technologien, eingesetzte Produkte, Frameworks, Betriebssysteme, Methoden, Muster).
+
+| Teilnahme an CPSA-A-akkreditierten Schulungen im Umfang von insgesamt mindestens 70 Credit Points aus allen drei verschiedenen Kompetenzbereichen mit mindestens 10 Credit Points in jedem Kompetenzbereich.
+| Teilnahmebescheinigungen der akkreditierten Trainingsprovider
+
+| Geheimhaltungsvereinbarung die Prüfungsaufgabe und Gutachten bzw. Korrekturen betreffend
+| Persönliche, schriftliche Einverständniserklärung der zu prüfenden Person, die erhaltene Aufgabe, sämtliche bei der Erarbeitung entstandenen Unterlagen, Modelle, Dokumente und Notizen sowie die Gutachten bzw. Korrekturen nicht an andere Personen oder Organisationen weiterzugeben. Dies ist ein Standardvertrag, der im Falle der Verletzung durch die zu prüfende Person eine Konventionalstrafe vorsieht. Das Dokument erhalten Sie von der Zertifizierungsstelle.
+|===
+
+Das iSAQB behält sich vor, diese Voraussetzungen komplett oder in Stichproben zu überprüfen, insbesondere die Art und Dauer der Mitarbeit an den geforderten IT-Systemen – in diesem Fall kann die Angabe von Referenzen oder anzusprechenden Personen notwendig sein.
+
+Beispiele:
+
+* Josef E. absolviert die Architektur-Bewertung (20 CP methodisch), Architektur-Dokumentation (20 CP methodisch) sowie die Web-Architekturen (30 CP technisch).
+Die damit insgesamt 70 CPs genügen nicht für die Teilnahme an der CPSA-A-Zertifizierung, da in diesem Fall 10 CP in kommunikativer Kompetenz fehlen.
+* Hannah A. hat die Schulung Web-Architekturen besucht, für die das iSAQB 30 CP technischer Kompetenz anrechnet.
+Durch Absolvieren der Architektur-Bewertung (20 CP methodisch), Architektur-Dokumentation (20 CP methodisch) sowie einer Softskill-Schulung (30 CP kommunikativ) erreicht Hannah A. mehr als die erforderlichen 70 CP und hat in jedem Kompetenzbereich mindestens 10 CP.
+// end::DE[]
+
+// tag::EN[]
+== Examination requirements
+
+To be certified, the examinee must provide written evidence to the certification body which demonstrates that they meet the following requirements:
+
+[cols="2,3",options="header"]
+|===
+| Requirement | Evidence to be submitted
+
+| Certified Professional for Software Architecture, Foundation Level
+| iSAQB certificate
+
+| A minimum of three years of full-time professional experience in the IT industry, including involvement in the design and development of at least two different IT systems.
+| Overview, in tabular form, of activities as well as relevant IT systems. List of key features as bullet points (system & project scope, sector, technologies, products used, frameworks, operating systems, methods, patterns).
+
+| Participation in CPSA-A-accredited training with a total score of at least 70 credit points gained in all three different areas of competence and at least 10 credit points in each competence area.
+| Certificates of attendance issued by the accredited training providers
+
+| Non-disclosure agreement concerning the examination task and reports (expert opinions) resp. corrections
+| Personal, written declaration of consent by the examinee not to pass on the examination task they received, any documents, models, papers, and notes created during the task processing as well as the reports (expert opinions) or corrections to other persons or organizations. This is a standard contract that stipulates a penalty for any breach of contract by the examinee. The document can be obtained from the certification body.
+|===
+
+The iSAQB reserves the right to verify the fulfillment of these requirements in their entirety or to perform spot checks, in particular regarding the type and duration of involvement in the required IT systems.
+If applicable, references or persons to be addressed may have to be provided.
+
+Examples:
+
+* Josef E. has completed the modules Architecture Evaluation (20 CPs, methodical), Architecture Documentation (20 CPs, methodical), and Web Architecture (30 CPs, technological).
+The resulting total score of 70 CPs is not sufficient for CPSA-A certification, as 10 CPs are missing in communicative competence.
+* Hannah A. attended the Web Architecture course, for which the iSAQB awards 30 CPs of technical competence.
+By completing the modules Architecture Evaluation (20 CPs, methodical), Architecture Documentation (20 CPs, methodical), and Soft Skills (30 CPs, communicative), Hannah A. has gained more than the 70 CPs required and has at least 10 CPs in each area of competence.
+// end::EN[]

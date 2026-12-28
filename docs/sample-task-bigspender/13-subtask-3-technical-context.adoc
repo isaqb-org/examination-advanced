@@ -1,0 +1,31 @@
+// tag::DE[]
+=== Teilaufgabe 3 – Technischer Kontext
+
+Erstellen Sie einen technischen Kontext für BigSpender.
+Identifizieren Sie alle Benutzer, Geräte und Fremdsysteme, auch solche, die technisch motiviert sind und in der fachlichen Kontextsicht (oben) fehlen.
+Entscheiden Sie dabei, welche Teile Sie im Rahmen des Vorhabens selber entwickeln würden, und welche Sie zukaufen (bzw. als Open Source verwenden) und grenzen Sie dies entsprechend ab.
+Geben Sie bei jeder Verbindung zwischen technischen Knoten auch jeweils den Kommunikationsmechanismus an.
+
+Erwartete Ergebnisse:
+
+* Kontextdiagramm
+* Kurze Beschreibungen zu den gezeigten Akteuren und Systemen (jeweils 2-3 Sätze)
+* Angabe des Kommunikationsmechanismus als Beschriftung an den Verbindungen zwischen den gezeigten Knoten
+* Übersicht über die zugekauften und Open Source Teile
+// end::DE[]
+
+// tag::EN[]
+=== Subtask 3 – Technical context
+
+Create a technical context for BigSpender.
+Identify all of the users, devices, and external systems, including those that are technically motivated and are missing in the business context view (above).
+Decide which parts you would develop yourself as part of the project, and which you would buy in (or use as open source) and distinguish these accordingly.
+Also state the communication mechanism for each connection between technical nodes.
+
+Expected results:
+
+* Context diagram
+* Short descriptions of the actors and systems shown (each 2-3 sentences)
+* Statement of the communication mechanism as a label at the connections between the nodes shown
+* Overview of the purchased and open source parts
+// end::EN[]

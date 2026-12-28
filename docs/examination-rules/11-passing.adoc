@@ -1,0 +1,36 @@
+// tag::DE[]
+== Bedingungen zum Bestehen der Prüfung
+
+Die Prüfung gilt als bestanden, wenn beide Prüfungsteile bestanden wurden, d. h. die Prüfungsteile müssen, jeder für sich betrachtet, unabhängig vom anderen Teil, bestanden werden.
+Das Bestehen von Teil 1 ist Voraussetzung für die Teilnahme an Teil 2.
+Beide Teile der Prüfung müssen innerhalb von 12 Monaten ab der ersten Teilnahme an der Prüfung abgeschlossen werden, sonst ist die Prüfung nicht bestanden.
+Diese Frist von 12 Monaten gilt in allen denkbaren Fällen, auch bei Wiederholung einzelner Teile.
+
+=== Benachrichtigung über Ergebnisse und evtl. Wiederholungsprüfungen
+
+Die Benachrichtigung über die Ergebnisse der Prüfungsteile, ebenso wie der Versand der Zertifikatsurkunde, erfolgt schriftlich durch die Zertifizierungsstelle an die von der zu prüfenden Person angegebene Adresse.
+
+Falls die Prüfenden in der Hausarbeit oder in der mündlichen Prüfung gravierende Mängel feststellen, die zu einem Nichtbestehen des Prüfungsteils führen, besteht einmalig die Möglichkeit der Nachbesserung innerhalb von zwei Monaten ab dem Datum der Mitteilung über das Nichtbestehen an die zu prüfende Person.
+In diesem Fall wird die Zertifizierungsstelle eine Nachprüfungsgebühr von 750 Euro zzgl. MwSt. berechnen.
+Auch über den schriftlichen Teil der etwaigen Nachprüfung gibt es Prüfungsgutachten, die aber nicht zur Gänze neu sein müssen, sondern auf die Originalgutachten aufsetzen können („Delta-Gutachten“) oder auch nur die besonders bemängelten Teile behandeln können.
+
+Falls auch die Nachprüfung von mindestens zwei Prüfenden als nicht bestanden bewertet wird, so kann die zu prüfende Person frühestens nach Ablauf eines Jahres eine erneute Prüfung beantragen.
+// end::DE[]
+
+// tag::EN[]
+== Requirements for passing the examination
+
+The examination shall be deemed passed if both examination parts have been passed, i.e., each examination part must be passed individually and independently from the other part.
+Passing part 1 is a prerequisite for progressing to part 2.
+Both parts of the examination must be completed within 12 months of the first examination; failing that, the examination result shall be a fail.
+This twelve-month deadline shall apply in all conceivable cases, including the repetition of individual parts.
+
+=== Notification of results and potential repeat examination
+
+Just as certification documents, notification letters containing the results of examination parts shall be sent in writing by the certification body to the address specified by the examinee.
+If the examiners identify serious shortcomings in the assignment or in the oral examination that fail that part of the examination, there is a one-off opportunity for revision within two months from the date on which the examinee is notified of the failed examination part.
+In this case, the certification body will charge a fee of 750 euros plus VAT for the repeat examination.
+There are also examination reports for the written part of any repeat examination; these do not have to be completely new but may be based on the original reports ("delta reports") or may address only the particularly criticized parts.
+
+If the repeat examination is also deemed a failure by at least two examiners, the examinee will have to wait at least one year before requesting a new examination.
+// end::EN[]

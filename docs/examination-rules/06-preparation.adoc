@@ -1,0 +1,49 @@
+// tag::DE[]
+== Vorbereitung der Prüfung
+
+Es wird empfohlen, dass die zu prüfende Person ihre Prüfung zunächst grob plant, notwendige Schulungen besucht und sich dann zur Prüfung anmeldet.
+
+=== Bestandsaufnahme
+
+Die zu prüfende Person schaut zunächst nach, ob sie CPSA-A-akkreditierte Schulungen besucht hat (Nachweis des Besuchs erforderlich) und wie viele der für die Zertifizierung zum CPSA-A erforderlichen Credit Points sie schon nachweisen kann.
+Die aktuelle Liste der für die CPSA-A-Zertifizierung akkreditierten Schulungen findet sich auf der link:https://www.isaqb.org/de/zertifizierungen/zertifizierungen-uebersicht/cpsa-advanced-level/[Webseite zum Advanced-Level].
+
+=== Suche nach CPSA-A-akkreditierten Schulungen
+
+Die zu prüfende Person sucht zum Erwerb der für die Zertifizierung zum CPSA-A erforderlichen Credit Points eine oder mehrere akkreditierte Schulungen aus.
+Informationen zu Lehrplanmodulen und deren Credit Points finden sich auf der link:https://www.isaqb.org/de/zertifizierungen/zertifizierungen-uebersicht/cpsa-advanced-level/[iSAQB-Website].
+Informationen zu akkreditierten Schulungen befinden sich auf der iSAQB-Website im link:https://www.isaqb.org/de/trainings/training-finden/[Trainingskalender].
+Detaillierte Informationen über die akkreditierten Schulungen sind direkt bei den akkreditierten Trainingsprovidern erhältlich.
+
+=== Besuch akkreditierter Schulungen
+
+Die zu prüfende Person besucht zum Erwerb der für die Zertifizierung zum CPSA-A erforderlichen Credit Points eine oder mehrere akkreditierte Advanced-Level-Trainings.
+Die zu prüfende Person meldet sich direkt bei dem akkreditierten Trainingsprovider zu der gewünschten Schulung (bzw. den gewünschten Schulungen) an.
+Der Trainingsprovider übergibt der zu prüfenden Person bei erfolgreichem Abschluss der Schulung eine Teilnahmebestätigung, auf der die erworbenen Credit Points ausgewiesen sind.
+Für einen erfolgreichen Abschluss der Schulung muss die Anwesenheitszeit mindestens 75% der gesamten Dauer der Schulung betragen.
+// end::DE[]
+
+// tag::EN[]
+== Examination preparation
+
+It is recommended that the examinee first roughly plans their examination, attends the necessary training courses, and then registers for the examination.
+
+=== Stock-check
+
+To begin with, the examinee checks whether they have attended any CPSA-A-accredited training courses (proof of attendance required) and how many of the credit points required for CPSA-A certification they have achieved to date.
+An up-to-date list of training recognized for CPSA-A certification is available on the link:https://www.isaqb.org/certifications/cpsa-certifications/cpsa-advanced-level/[Advanced Level web page].
+
+=== Search for CPSA-A-accredited training
+
+To be awarded the credit points required for CPSA-A certification, the examinee must select one or more accredited training courses.
+Information on curricular modules and their credit points can be found on the link:https://www.isaqb.org/certifications/cpsa-certifications/cpsa-advanced-level/[iSAQB website].
+Information on accredited training providers can be found on the iSAQB website using the link:https://www.isaqb.org/trainings/find-a-training/[training calendar].
+Detailed information about accredited training is available directly from the accredited training providers.
+
+=== Attending accredited training courses
+
+The examinee must attend one or more accredited training courses to earn the credit points required for CPSA-A certification.
+For training courses they wish to attend (one or more), the examinee must register directly with the accredited training providers.
+Upon successful completion of training, the training provider will issue the examinee a training certificate specifying the number of credit points awarded.
+For successful completion of the training, attendance must be at least 75% of the total training duration.
+// end::EN[]

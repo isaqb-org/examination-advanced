@@ -1,0 +1,59 @@
+// tag::DE[]
+=== Teilaufgabe 5 – Technologie-Entscheidungen
+
+Legen Sie einen Technologiestack grob fest, der Ihren Entwurf auf reale IT abbildet und beschreiben Sie ihn (Programmiersprachen, Betriebssysteme, Datenbanktechnologien, Kommunikationsmechanismen, usw.).
+
+Erklären und begründen Sie dann, wie Sie die Qualitätsziele, die Sie in Teilaufgabe 1 ermittelt haben, technisch sicherstellen und welche Elemente und Mechanismen, die Ihr Technologiestack anbietet, Sie in Ihrer Lösung einsetzen.
+
+Um es möglichst konkret zu machen, greifen Sie bitte *eine* Interaktion eines Benutzers mit dem BigSpender-System heraus und beschreiben Sie genau, wie sie abläuft und welche Teile des Systems dabei involviert sind.
+Zeigen Sie dabei auf, welche dieser involvierten Teile Sie in Ihrer Lösung für die Einhaltung der Qualitätsziele verantwortlich gemacht haben und wie diese Teile die Einhaltung der Qualitätsziele tatsächlich sicherstellen.
+
+Liefern Sie darüber hinaus eine tabellarische Schritt-für-Schritt-Darstellung des Ablaufs der *einen* Interaktion, wobei jede Zeile der Tabelle jeweils einen Schritt im System beschreibt.
+Drei Spalten der Tabelle beantworten für jeden dieser Schritte jeweils die folgenden Fragen:
+
+. Was passiert in diesem Schritt?
+. Welche Teile des Systems sind beteiligt? (z.B. Angabe der fachlichen Komponenten, Infrastrukturkomponenten, Frameworks, Schichten im System, etc.)
+. Welchen Beitrag zur Erreichung der Qualitätsziele leisten diese Systemteile in diesem Schritt?
+
+Es soll daraus erkennbar werden, welche Strategien Sie zur Sicherstellung der Qualitätsziele gewählt haben und welches „Konzert der Systemteile“ Sie dafür stattfinden lassen.
+
+Je nachdem, welchen Technologiestack Sie gewählt haben, werden sich die folgenden Aspekte unterschiedlich auswirken:
+
+* Client-Technologien: Oberflächen, Bearbeitung von Benutzereingaben
+* Server-Technologien: Request-Bearbeitung, Workflow-Steuerung
+* Persistenztechnologien: Speicherung, Sicherstellung der Daten-Integrität
+* Kommunikationstechnologien: Clients zu Server, Server zu Fremdsystemen
+* Sicherheitstechnologien: Authentisierung, Autorisierung, Mandantenfähigkeit
+
+Wählen Sie eine geeignete Darstellung des Technologie-Stacks und stellen Sie sicher, dass nachvollzogen werden kann, wie die Technologie verwendet wird.
+// end::DE[]
+
+// tag::EN[]
+=== Subtask 5 – Technology decisions
+
+Roughly define a technology stack that maps your design on real IT and describe it (programming language, operating systems, database technologies, communication mechanisms, etc.).
+
+Then explain and rationalize how you will technically ensure the quality goals you identified in subtask 1, and which of the elements and mechanisms offered by your technology stack you are using in your solution.
+
+To make it as specific as possible, please pick out *one* user interaction with the BigSpender system and describe precisely how it works and what parts of the system are involved.
+In doing so, show which of these involved parts you have made responsible for compliance with the quality goals in your solution and how these parts actually ensure compliance with the quality goals.
+
+Also deliver a tabular step-by-step presentation of the workflow for the *one* interaction, whereby each row of the table describes one step in the system.
+Three columns of the table answer the following questions for each of these steps:
+
+. What happens in this step?
+. Which parts of the system are involved? (e. g., state the business components, infrastructure components, frameworks, layers in the system, etc.)
+. What contribution towards achieving the quality goals do these system parts make in this step?
+
+It should be possible to see from this what strategies you have chosen to ensure the quality goals and what “concert of system parts” you will bring about to do this.
+
+Depending on which technology stack you have chosen, the following aspects will have a different effect:
+
+* Client technologies: User interfaces, processing of user inputs
+* Server technologies: Request processing, workflow control
+* Persistence technologies: Saving, ensuring data integrity
+* Communication technologies: Clients to servers, servers to external systems
+* Security technologies: Authentication, authorization, multi-client capability
+
+Select a suitable presentation of the technology stack and ensure that it is possible to see how the technology is used.
+// end::EN[]

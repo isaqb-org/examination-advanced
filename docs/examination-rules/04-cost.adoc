@@ -1,0 +1,13 @@
+// tag::DE[]
+== Kosten der Prüfung
+
+Für die Teilnahme an der Prüfung ist von der zu prüfenden Person eine Prüfungsgebühr zu entrichten, zusätzlich zu den Kosten der individuell gewählten Schulungen.
+Die Gebühr beträgt aktuell 2.550,00 EUR plus MwSt.
+// end::DE[]
+
+// tag::EN[]
+== Examination cost
+
+In addition to expenses for individually selected training, the examinee must pay an examination fee to participate in the examination.
+Currently, the fee is 2,550.00 EUR plus VAT.
+// end::EN[]

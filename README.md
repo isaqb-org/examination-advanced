@@ -9,7 +9,7 @@ This repository is public. Never add real examination tasks, reports or guidance
 | Document | Source | Published before this repository |
 |---|---|---|
 | Examination rules, 28 December 2026 | [docs/examination-rules.adoc](docs/examination-rules.adoc) | `2026.1-rev0`, 2 September 2026: [English](existing-docs/examination-rules-en.pdf), [German](existing-docs/examination-rules-de.pdf) |
-| Sample task "BigSpender" (information system), version 1.6, 28 December 2026 | [docs/sample-task-bigspender.adoc](docs/sample-task-bigspender.adoc) | PDF: [English](existing-docs/sample-task-bigspender-en.pdf), [German](existing-docs/sample-task-bigspender-de.pdf) |
+| Sample task "BigSpender" (information system), 28 December 2026 | [docs/sample-task-bigspender.adoc](docs/sample-task-bigspender.adoc) | `2017.1-rev0`, 20 May 2017: [English](existing-docs/sample-task-bigspender-en.pdf), [German](existing-docs/sample-task-bigspender-de.pdf) |
 
 The AsciiDoc files were made from the PDF files. The [changelog](CHANGELOG.md) lists all changes since then.
 

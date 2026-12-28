@@ -12,10 +12,10 @@ include::config/i18n-definitions.adoc[tags={language}]
 
 <<<
 ifeval::["{language}" == "DE"]
-Version 1.6, 28.12.2026
+28.12.2026
 endif::[]
 ifeval::["{language}" == "EN"]
-Version 1.6, December 28, 2026
+December 28, 2026
 endif::[]
 
 :sectnums!:
